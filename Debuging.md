@@ -1,5 +1,3 @@
-## How to debug
-
 #### Normal debugging
 Uncomment line in `Dockerfile`
 ```dockerfile
