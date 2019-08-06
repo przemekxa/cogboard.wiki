@@ -21,6 +21,9 @@ const DefaultWidget = () => {
 
 export default DefaultWidget;
 ```
+
+## Upddate `index`
+
 Also you must update `cogboard-webapp/src/components/widgets/index.js` and register your new widget.
 
 # Backend
@@ -54,5 +57,6 @@ class JenkinsJobWidget(vertx: Vertx, config: JsonObject) : AsyncWidget(vertx, co
     }
 }
 ```
+## Upddate `WidgetIndex`
 
 Also you must update `com.cognifide.cogboard.widget.WidgetIndex` and register your new widget.
