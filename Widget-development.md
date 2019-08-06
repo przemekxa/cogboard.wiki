@@ -1,6 +1,6 @@
 # Frontend
 
-## Add new widget file
+### Add new widget file
 
 All available widgets are listed in cogboard-webapp/src/components/widgets/types. Create new file or copy any existing widget. Remember to keep filename convention - WidgetNameWidget.js. Widget is a React functional component which consume props from the backend server.
 
@@ -22,13 +22,13 @@ const DefaultWidget = () => {
 export default DefaultWidget;
 ```
 
-## Upddate `index`
+### Update `index`
 
 Also you must update `cogboard-webapp/src/components/widgets/index.js` and register your new widget.
 
 # Backend
 
-## Add new Widget Class
+### Add new Widget Class
 
 All available widgets are listed in `com.cognifide.cogboard.widget.type` packkage. Create new Kotlin class for new widget. Remember to keep filename convention - WidgetNameWidget.kt. Widget should extend `BaseWidget` or `AsyncWidget`. Use `AsyncWidget` when widget is communicating with 3rd party data source, `BaseWidget` otherwise.
 
@@ -57,6 +57,6 @@ class JenkinsJobWidget(vertx: Vertx, config: JsonObject) : AsyncWidget(vertx, co
     }
 }
 ```
-## Upddate `WidgetIndex`
+### Upddate `WidgetIndex`
 
 Also you must update `com.cognifide.cogboard.widget.WidgetIndex` and register your new widget.
