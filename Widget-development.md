@@ -35,12 +35,12 @@ class JenkinsJobWidget(vertx: Vertx, config: JsonObject) : AsyncWidget(vertx, co
 
     private val url: String = config.endpointProp("url")
 
-
+    // this method will be executed for once or in schedule
     override fun updateState() {
         httpGet(url = "$url/api/json") // send request for JSON to 3rd party
     }
 
-    // implement handleResponse(...) which is executed when httpGet or httpPost gets data
+    // handleResponse(...) is executed when httpGet or httpPost finishes and gets data
     override fun handleResponse(responseBody: JsonObject) {
         responseBody.getJsonObject("data")?.let {
             val status = Widget.Status.from(it.getString("result"))
@@ -49,7 +49,7 @@ class JenkinsJobWidget(vertx: Vertx, config: JsonObject) : AsyncWidget(vertx, co
             send(JsonObject()
                     .put(CogboardConstants.PROP_ID, id) // required
                     .put(CogboardConstants.PROP_STATUS, status) // new status for widget
-                    .put(CogboardConstants.PROP_CONTENT, it)) // new content for widget markup
+                    .put(CogboardConstants.PROP_CONTENT, it)) // new content for widget
         }
     }
 }
