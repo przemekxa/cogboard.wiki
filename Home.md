@@ -1,5 +1,6 @@
 # Welcome to the cogboard wiki
 
+[Config Backup](ConfigBackup)
 [Debuging](Debuging)
 
 #### Widgets:
