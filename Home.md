@@ -1,7 +1,7 @@
 # Welcome to the cogboard wiki
 
-[Config Backup](ConfigBackup)
-[Debuging](Debuging)
+[Config Backup](ConfigBackup)  
+[Debuging](Debuging)  
 
 #### Widgets:
 * [Jenkins Job Widget](Jenkins-Job-Widget)
