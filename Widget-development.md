@@ -30,7 +30,7 @@ Also you must update `cogboard-webapp/src/components/widgets/index.js` and regis
 
 ### Add new Widget Class
 
-All available widgets are listed in `com.cognifide.cogboard.widget.type` packkage. Create new Kotlin class for new widget. Remember to keep filename convention - WidgetNameWidget.kt. Widget should extend `BaseWidget` or `AsyncWidget`. Use `AsyncWidget` when widget is communicating with 3rd party data source, `BaseWidget` otherwise.
+All available widgets are listed in `com.cognifide.cogboard.widget.type` package. Create new Kotlin class for new widget. Remember to keep filename convention - WidgetNameWidget.kt. Widget should extend `BaseWidget` or `AsyncWidget`. Use `AsyncWidget` when widget is communicating with 3rd party data source, `BaseWidget` otherwise.
 
 Example:
 ```kotlin
