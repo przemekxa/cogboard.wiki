@@ -5,7 +5,7 @@
 
 #### Widgets:
 * [Jenkins Job Widget](Jenkins-Job-Widget)
-* [SonarQube Widget](Sonar-Qube-Widget)
+* [SonarQube Widget](SonarQube-Widget)
 * [Service Check Widget](Service-Check-Widget)
 
 #### Development:
