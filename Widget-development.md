@@ -26,7 +26,8 @@ export default DefaultWidget;
 
 Also you must update `cogboard-webapp/src/components/widgets/index.js` and register your new widget.
 
-# Backend
+# Backend (optional)
+When widget doesn't do anything on backed and just displays fields given in configuration then backend part is not required.
 
 ### Add new Widget Class
 
