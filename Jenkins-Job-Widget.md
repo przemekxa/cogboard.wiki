@@ -4,4 +4,10 @@
 * `Path` - path to the job | example: `/job/ProjectName/job/build-name`
 
 
-`*` endpoints are configured on different level
+`*` example Jenkins Endpoint props:
+    id: "endpoint1",
+    label: "Jenkins Cognifide",
+    url: "http://internal.urlor IP address",
+    publicUrl: "https://external.url",
+    user: "user.name",
+    password: "pass"
