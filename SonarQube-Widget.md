@@ -12,4 +12,14 @@
    * In URL you will find `ID` number | <sonarqube_host>/overview?id=`316488`  
    * On a page (upper-right corner) you will find `Key`
 
-`*` endpoints are configured on different level
+`*` example SonarQube Endpoint props:
+```js
+  {
+    id: "endpoint2",
+    label: "SonarQube Endpoint",
+    url: "http://internal.url or http://ip.address",
+    publicUrl: "https://external.url",
+    user: "user.name",
+    password: "pass"
+  }
+```
