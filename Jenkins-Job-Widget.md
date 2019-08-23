@@ -5,7 +5,7 @@
 
 
 `*` example Jenkins Endpoint props:
-```json
+```js
   {
     id: "endpoint1",
     label: "Jenkins Cognifide",
