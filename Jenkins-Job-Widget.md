@@ -8,8 +8,8 @@
 ```js
   {
     id: "endpoint1",
-    label: "Jenkins Cognifide",
-    url: "http://internal.urlor IP address",
+    label: "Jenkins Endpoint",
+    url: "http://internal.url or http://ip.address",
     publicUrl: "https://external.url",
     user: "user.name",
     password: "pass"
