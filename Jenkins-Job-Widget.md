@@ -5,9 +5,13 @@
 
 
 `*` example Jenkins Endpoint props:
+```json
+  {
     id: "endpoint1",
     label: "Jenkins Cognifide",
     url: "http://internal.urlor IP address",
     publicUrl: "https://external.url",
     user: "user.name",
     password: "pass"
+  }
+```
