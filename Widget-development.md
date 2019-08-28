@@ -52,7 +52,6 @@ class JenkinsJobWidget(vertx: Vertx, config: JsonObject) : AsyncWidget(vertx, co
 
             // at the end use send(...) to notify front-end that widget status has changed
             send(JsonObject()
-                    .put(CogboardConstants.PROP_ID, id) // required
                     .put(CogboardConstants.PROP_STATUS, status) // new status for widget
                     .put(CogboardConstants.PROP_CONTENT, it)) // new content for widget
         }
