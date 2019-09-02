@@ -1,6 +1,7 @@
 # Welcome to the cogboard wiki
 
 [Config Backup](Config-Backup)  
+[Web Socket Config](web-socket-configuration)
 [Debuging](Debuging)  
 
 #### Widgets:
