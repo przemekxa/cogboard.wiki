@@ -1,8 +1,9 @@
 # Welcome to the cogboard wiki
 
-[Config Backup](Config-Backup)  
-[Web Socket Config](web-socket-configuration)
-[Debuging](Debuging)  
+### Configuration
+* [Config Backup](Config-Backup)  
+* [Web Socket Config](web-socket-configuration)
+* [Debuging](Debuging)
 
 #### Widgets:
 * [Jenkins Job Widget](Jenkins-Job-Widget)
