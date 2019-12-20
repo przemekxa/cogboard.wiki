@@ -2,7 +2,11 @@
 
 ### Prerequisites
 
-* [Docker](https://www.docker.com/)
+* [Docker](https://www.docker.com/) installed
+
+Initialize docker with command below:
+
+`docker swarm init`
 
 ### Setup
 
@@ -38,12 +42,12 @@ Your file structure should look like this:
         depends_on:
           - "backend"
         ports:
-          - "10080:80"
+          - "80:80"
 ```
 
-Initialize docker and deploy app:
+Port `80` is a default, you can change any time.
 
-`docker swarm init`
+Deploy app:
 
 `docker stack deploy -c ./cogboard-compose.yml cogboard`
 
