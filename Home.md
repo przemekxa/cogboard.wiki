@@ -2,11 +2,11 @@
 
 ### Prerequisites
 
-* Docker
+* [Docker](https://www.docker.com/)
 
 ### Setup
 
-Create a directory for your Cogboard instance and create a compose file named:
+Create a directory for your Cogboard instance and create a compose file inside named:
 `cogboard-compose.yml` with the snippet below:
 
 ```
