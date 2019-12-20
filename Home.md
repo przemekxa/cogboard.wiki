@@ -1,5 +1,7 @@
 # Welcome to the cogboard wiki
 
+
+
 ### Configuration
 * [Config Backup](Config-Backup)  
 * [Web Socket Config](web-socket-configuration)
