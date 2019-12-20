@@ -7,9 +7,19 @@
 ### Setup
 
 Create a directory for your Cogboard instance,
-inside your new directory create two directories:
+inside your new directory create directory:
 * `mnt`
+
+and in `mnt` create directory: 
 * `content`
+
+Your file structure should look like this:
+
+```
+    cogboard
+        /mnt/content
+        cogboard-compose.yml
+```
 
  and in the main directory create a compose file named:
 `cogboard-compose.yml` with the snippet below:
@@ -29,15 +39,6 @@ inside your new directory create two directories:
           - "backend"
         ports:
           - "10080:80"
-```
-
-Your file structure should look like this:
-
-```
-    cogboard
-        mnt
-        content
-        cogboard-compose.yml
 ```
 
 Initialize docker and deploy app:
