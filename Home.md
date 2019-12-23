@@ -11,13 +11,11 @@ Initialize docker with command below:
 
 ### Setup
 
-1. Download [Cogboard](https://github.com/Cognifide/cogboard/raw/CLAN6-135-Setup-project-instruction/cogboard.7z)
+1. Download [Cogboard](https://github.com/Cognifide/cogboard/prod/cogboard.zip)
 
-2. Unzip it
+2. Extract downloaded archive
 
-3. Open your unzipped directory
-
-4. Start Cogboard with command below:
+3. Start Cogboard by executing below command from root folder of extracted archive
 
 `docker stack deploy -c ./cogboard-compose.yml cogboard`
 
