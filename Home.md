@@ -2,7 +2,8 @@
 
 ### Prerequisites
 
-* [Docker](https://www.docker.com/) installed ([Docker desktop](https://www.docker.com/products/docker-desktop) on Windows)
+* [Docker](https://www.docker.com/) installed
+([Docker desktop](https://www.docker.com/products/docker-desktop) on Windows)
 
 Initialize docker with command below:
 
@@ -10,46 +11,13 @@ Initialize docker with command below:
 
 ### Setup
 
-Create a directory for your Cogboard instance,
-inside your new directory create directory:
-* `mnt`
+1. Download [Cogboard](https://github.com/Cognifide/cogboard/raw/CLAN6-135-Setup-project-instruction/cogboard.7z)
 
-and in `mnt` create directory: 
-* `content`
+2. Unzip it
 
-Your file structure should look like this:
+3. Open your unzipped directory
 
-```
-    cogboard
-        /mnt/content
-        cogboard-compose.yml
-```
-
- and in the main directory create a compose file named:
-`cogboard-compose.yml` with the snippet below:
-
-```
-    version: "3.7"
-    
-    services:
-      backend:
-        image: "cogboard/cogboard-app:latest"
-        volumes:
-          - "./mnt:/data"
-    
-      frontend:
-        image: "cogboard/cogboard-web:latest"
-        depends_on:
-          - "backend"
-        ports:
-          - "80:80"
-```
-
-Port `80` is a default, you can change any time.
-
-Deploy app:
-
-`docker stack deploy -c ./cogboard-compose.yml cogboard`
+4. Start Cogboard: `docker stack deploy -c ./cogboard-compose.yml cogboard`
 
 ### Configuration
 * [Config Backup](Config-Backup)  
