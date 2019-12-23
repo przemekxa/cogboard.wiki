@@ -2,7 +2,7 @@
 
 ### Prerequisites
 
-* [Docker](https://www.docker.com/) installed
+* [Docker](https://www.docker.com/) installed (Docker tools on Windows)
 
 Initialize docker with command below:
 
