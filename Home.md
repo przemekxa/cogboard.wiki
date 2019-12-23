@@ -17,7 +17,9 @@ Initialize docker with command below:
 
 3. Open your unzipped directory
 
-4. Start Cogboard: `docker stack deploy -c ./cogboard-compose.yml cogboard`
+4. Start Cogboard with command below:
+
+`docker stack deploy -c ./cogboard-compose.yml cogboard`
 
 ### Configuration
 * [Config Backup](Config-Backup)  
