@@ -1,4 +1,4 @@
-1. [Setup](#anchor)
+1. [Getting started](#anchor)
     1. [Prerequisites](#anchor)
         * [Windows](#anchor)
         * [Mac](#anchor)
