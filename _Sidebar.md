@@ -4,7 +4,7 @@
         * [Mac](#anchor)
         * [Linux](#anchor)
     2. [Installation](#anchor)
-2. [Configuration](#anchor):
+2. [Configuration](#anchor)
    1. [Endpoints](#anchor)
    2. [Credentials](#anchor)
    3. [Widgets](#anchor)
