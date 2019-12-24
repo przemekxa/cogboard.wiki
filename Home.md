@@ -19,6 +19,8 @@ Initialize docker with command below:
 
 `docker stack deploy -c ./cogboard-compose.yml cogboard`
 
+`docker stack rm cogboard` - use to un-deploy
+
 ### Configuration
 * [Config Backup](Config-Backup)  
 * [Web Socket Config](web-socket-configuration)
