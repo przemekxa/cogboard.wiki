@@ -1,3 +1,3 @@
-[Installation](#anchor)
+1. [Installation](#anchor)
 ***
 [Test](#anchor)
