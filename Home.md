@@ -11,7 +11,7 @@ Initialize docker with command below:
 
 ### Setup
 
-1. Download [Cogboard](https://github.com/Cognifide/cogboard/prod/cogboard.zip)
+1. Download [Cogboard](https://github.com/Cognifide/cogboard/cogboard.zip)
 
 2. Extract downloaded archive
 
