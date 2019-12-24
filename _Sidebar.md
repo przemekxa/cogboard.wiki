@@ -5,13 +5,13 @@
         * [Linux](#anchor)
     2. [Installation](#anchor)
 2. [Configuration](#anchor):
-   Endpoints:
-   Credentials:
-   Widgets:
-      Bamboo...
-      inne widgety
-3. [Development](#anchor):
-    Widget dewelopment
-        Backend
-        Frontend
-4.[Backup](#anchor):
+   1. [Endpoints](#anchor)
+   2. [Credentials](#anchor)
+   3. [Widgets](#anchor)
+      * Bamboo...
+      * inne widgety
+3. [Development](#anchor)
+    1. [Widget dewelopment](#anchor)
+        * Backend
+        * Frontend
+4.[Backup](#anchor)
