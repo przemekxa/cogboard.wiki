@@ -1,5 +1,5 @@
 1. [Setup](#anchor)
-    1. [Prerequisites](#anchor)
+1. [Prerequisites](#anchor)
         * [Windows](#anchor)
         * [Mac](#anchor)
         * [Linux](#anchor)
