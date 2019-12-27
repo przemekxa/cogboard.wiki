@@ -191,10 +191,9 @@ Widget displays current time and date of the specific timezone
 - `Display time` - check if time should be displayed
 - `Text Size` - choose size of date and time
         
-# Development:
-TODO
+# Development
+
 ## Widget development
-* [Widget development](Widget-development)
 
 ### Frontend
 
@@ -261,9 +260,26 @@ class JenkinsJobWidget(vertx: Vertx, config: JsonObject) : AsyncWidget(vertx, co
     }
 }
 ```
-#### Upddate `WidgetIndex`
+#### Update `WidgetIndex`
 
 Also you must update `com.cognifide.cogboard.widget.WidgetIndex` and register your new widget.
+
+### Debugging
+
+#### Normal debugging
+Uncomment line in `Dockerfile`
+```dockerfile
+RUN sed -i 's/# JVM_DEBUG=/JVM_DEBUG=/g' /usr/local/knotx/bin/knotx
+```
+
+#### Startup debugging - use this when debugging `start()` methods
+Uncomment line in `Dockerfile`
+```dockerfile
+RUN sed -i 's/suspend=n/suspend=y/g' /usr/local/knotx/bin/knotx
+```
+
+
+**IMPORTANT !** - Make sure that `CMD [ "knotx", "run-knotx" ]` is a last command in `Dockerfile`
 
 # Backup
 Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
@@ -298,10 +314,6 @@ Failed to deploy 'cogboard Image id: cogboard/cogboard-app': com.github.dockerja
 If you recently changed your AD password.
 
 ##### Try to restart `Docker Desktop` so it will ask You for AD credentials to access local filesystem.
-
----
-
-#### 2.
 
 ---
 
