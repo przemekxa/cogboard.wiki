@@ -39,29 +39,33 @@ Initialize docker with command below:
 `docker stack rm cogboard` - use to un-deploy
 
 # Configuration
-
+* [Web Socket Config](web-socket-configuration)
 ## Endpoints
-
+TODO
 ## Credentials
-
+TODO
 ## Widgets
 
 * [Jenkins Job Widget](Jenkins-Job-Widget)
 * [SonarQube Widget](SonarQube-Widget)
 * [Service Check Widget](Service-Check-Widget)
 
-* [Config Backup](Config-Backup)  
-* [Web Socket Config](web-socket-configuration)
 * [Debuging](Debuging)
 
 
 # Development:
-
+TODO
 ## Widget development
 * [Widget development](Widget-development)
 
 ### Backend
-
+TODO
 ### Frontend
-
+TODO
 # Backup
+Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
+* Config is stored under `<project_root>/mnt/config.json`.  
+* Config can be backed-up or even versioned with git - in order to backup `config.json` make a git repository from `mnt` folder and backup it like any other file in a project.
+
+#### `config.json` will be persistent even after new docker container was created.
+#### No automatic feature for backup config is currently implemented.
