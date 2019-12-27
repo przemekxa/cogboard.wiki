@@ -11,7 +11,7 @@
         * Bamboo...
         * inne widgety
 3. [Development](#Development)
-    1. [Widget dewelopment](#Widget-dewelopment)
+    1. [Widget development](#Widget-development)
         * Backend
         * Frontend
 4. [Backup](#Backup)
