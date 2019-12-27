@@ -25,3 +25,6 @@
         * [Backend](#Backend)
         * [Frontend](#Frontend)
 4. [Backup](#Backup)
+5. [Additional Info](#Additional-Info)
+    1. [Stack](#Stack)
+    2. [Tips](#Tips)

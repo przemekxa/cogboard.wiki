@@ -202,11 +202,43 @@ TODO
 TODO
 # Backup
 Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
-* Config is stored under `<project_root>/mnt/config.json`.  
-* Config can be backed-up or even versioned with git - in order to backup `config.json` make a git repository from `mnt` folder and backup it like any other file in a project.
+* Config files are stored under `<project_root>/mnt/` folder.  
+* `mnt` folder contains:  
+  * `config.json` - in this file setup of boards and widgets is held
+  * `endpoints.json` - in this file setup of endpoints and credentials is held
+* In order to backup files copy files from `mnt` folder somewhere safe.
 
-#### `config.json` will be persistent even after new docker container was created.
-#### No automatic feature for backup config is currently implemented.
+#### All files in `mnt` folder will be persistent even after new docker container was created.
+
+# Info
+
+## Stack
+ * Platform: [Docker](https://www.docker.com/) and [Knot.x](http://knotx.io/)
+ * Backend language: [Kotlin](https://kotlinlang.org/)
+ * Layout: [CSS Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
+ * Webapp: [React JS](https://reactjs.org/)
+ * Webapp UI: [Material UI](https://material-ui.com/)
+ * Webapp model: [Redux](https://redux.js.org/)
+ * Build with: [Gradle](https://gradle.org/)
+ 
+## Tips
+#### 1. Error while deploying Cogboard container
+
+If You see similar error while deploying Cogboard:
+
+```bash
+Failed to deploy 'cogboard Image id: cogboard/cogboard-app': com.github.dockerjava.api.exception.InternalServerErrorException: {"message":"error while creating mount source path '/host_mnt/c/Users/user.name/.workspace/cogboard/mnt': mkdir /host_mnt/c: file exists"
+```
+
+If you recently changed your AD password.
+
+##### Try to restart `Docker Desktop` so it will ask You for AD credentials to access local filesystem.
+
+---
+
+#### 2.
+
+---
 
 
 * [Debuging](Debuging)
