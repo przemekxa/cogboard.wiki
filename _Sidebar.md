@@ -8,8 +8,18 @@
     1. [Endpoints](#Endpoints)
     2. [Credentials](#Credentials)
     3. [Widgets](#Widgets)
-        * Bamboo...
-        * inne widgety
+        * [AEM Bundle Info](#AEM Bundle Info)
+        * [AEM Healthcheck](#AEM Healthcheck)
+        * [Bamboo Deployment](#Bamboo Deployment)
+        * [Bamboo Plan](#Bamboo Plan)
+        * [Checkbox](#Checkbox)
+        * [Iframe Embed](#IFrame Embed)
+        * [Jenkins Job](#Jenkins Job)
+        * [Service Check](#Service Check)
+        * [SonarQube](#SonarQube)
+        * [Text](#Text)
+        * [Whitespace](#Whitespace)
+        * [World Clock](#World Clock)
 3. [Development](#Development)
     1. [Widget development](#Widget-development)
         * Backend
