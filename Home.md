@@ -1,15 +1,32 @@
-## Getting started
+# Getting started
 
-### Prerequisites
+## Prerequisites
 
-* [Docker](https://www.docker.com/) installed
-([Docker desktop](https://www.docker.com/products/docker-desktop) on Windows)
+### Windows
+
+* [Docker desktop](https://www.docker.com/products/docker-desktop) installed
 
 Initialize docker with command below:
 
 `docker swarm init`
 
-### Setup
+### Mac
+
+* [Docker desktop](https://www.docker.com/products/docker-desktop) installed
+
+Initialize docker with command below:
+
+`docker swarm init`
+
+### Linux
+
+* [Docker](https://www.docker.com/) installed
+
+Initialize docker with command below:
+
+`docker swarm init`
+
+### Installation
 
 1. Download [Cogboard](https://github.com/Cognifide/cogboard/raw/master/cogboard.zip)
 
@@ -21,76 +38,30 @@ Initialize docker with command below:
 
 `docker stack rm cogboard` - use to un-deploy
 
-### Configuration
-* [Config Backup](Config-Backup)  
-* [Web Socket Config](web-socket-configuration)
-* [Debuging](Debuging)
+# Configuration
 
-#### Widgets:
+## Endpoints
+
+## Credentials
+
+## Widgets
+
 * [Jenkins Job Widget](Jenkins-Job-Widget)
 * [SonarQube Widget](SonarQube-Widget)
 * [Service Check Widget](Service-Check-Widget)
 
-#### Development:
+* [Config Backup](Config-Backup)  
+* [Web Socket Config](web-socket-configuration)
+* [Debuging](Debuging)
+
+
+# Development:
+
+## Widget development
 * [Widget development](Widget-development)
 
+### Backend
 
+### Frontend
 
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-a   
-
-
-# anchor
+# Backup
