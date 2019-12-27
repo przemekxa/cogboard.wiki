@@ -47,10 +47,63 @@ TODO
 ## Widgets
 ### AEM Bundle Info
 ### AEM Healthcheck
+#### Configuration:
+
+- `Endpoint` - choose AEM endpoint
+- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `Health Checks` - choose health checks which you would like to show\*
+
+`*` There are other health checks available in AEM. If other checks are desirable they can be added easily by contributing to:
+`cogboard-webapp/src/constants/index.js#AEM_HEALTH_CHECKS` constant.
+
+###### Tested on AEM v.6.5
 ### Bamboo Deployment
+#### Configuration:
+
+- `Endpoint` - choose configured Bamboo endpoint
+- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `ID` - choose deployment which you would like to show
+
+#### Where to find `ID` ?
+
+1. Go to `<bamboo_host>/deploy/viewAllDeploymentProjects.action`
+2. Click on deployment from list
+3. Project page opens:
+
+   - In URL you will find `ID` number >> <bamboo_host>/deploy/viewEnvironment.action?id=1234567
+
+###### Tested on Bamboo v.6.1.1
 ### Bamboo Plan
+#### Configuration:
+
+- `Endpoint` - choose configured Bamboo endpoint
+- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `ID` - choose plan you would like to show
+
+#### Where to find `ID` ?
+
+1. Go to `<bamboo_host>/allPlans.action`
+2. Click on plan from list
+3. Project page opens:
+   - In URL you will find `ID` number >> <bamboo_host>/browse/CSOI-SDFAPTAS
+
+###### Tested on Bamboo v.6.1.1
 ### Checkbox
+#### Description:
+
+Widget displays one of three status icons:
+
+- success (green check mark)
+- failure (red cancel icon)
+- indeterminate (indeterminate checkbox icon)
+
+User can toggle widget state by clicking its area.
+#### Configuration:
+No additional configuration needed
 ### Iframe Embed
+#### Configuration:
+* `URL` - url of a page that will be embedded as an iframe in a widget  
+example: `https://www.youtube.com/embed/uBP9K2QJSSs`
 ### Jenkins Job
 #### Configuration:
 * `Endpoint` - choose Jenkins endpoint*
@@ -71,9 +124,25 @@ TODO
 ```
 ### Service Check
 #### Configuration:
-* `Schedule Period` - time interval between executions | recommended: `300000` (5min)
-* `Path` - service url | example: `http://service.com/login`
-* `Expected Status Code` - status code that is expected for this service | default: 200
+
+- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `Request Method` - choose request method >> `GET | PUT | POST | DELETE`
+- `Endpoint` - choose service endpoint
+- `Path` - service url >> example: `/login`
+- `Request Body` - Optional field for `PUT` and `POST` requests (empty or in Json format >> example: `{ "user": "test", "password": "test" }`)
+- `Response body fragment` - response body fragment that is expected for this service
+- `Expected Status Code` - status code that is expected for this service >> default: `200`
+
+#### Presentation
+
+Widget displays:
+
+- Expected status code. If response status code is different it shows: ex. "200 EXPECTED, GOT 404"
+- Response status:
+  - `MATCH` - response includes expected response fragment
+  - `NOT MATCH` - response not includes expected reponse fragment
+  - `OK` - when expected response body remains empty
+- Response body message - in a popover after hover a mouse over reponse status
 ### SonarQube
 #### Configuration:
 * `Endpoint` - choose Jenkins endpoint*
@@ -101,17 +170,27 @@ TODO
   }
 ```
 ### Text
+#### Configuration:
+- `Text` - any text
+- `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
+- `Vertical Text` - rotate text by 90 degrees >> default: `false`
 ### Whitespace
+#### Configuration:
+No additional configuration needed
 ### World Clock
+#### Description:
+
+Widget displays current time and date of the specific timezone
+
+#### Configuration:
+
+- `Timezone` - choose GMT timezone
+- `Date Format` - choose date display format
+- `Time Format` - choose between 12 or 24 hour time format
+- `Display date` - check if date should be displayed
+- `Display time` - check if time should be displayed
+- `Text Size` - choose size of date and time
         
-        
-* [Jenkins Job Widget](Jenkins-Job-Widget)
-* [SonarQube Widget](SonarQube-Widget)
-* [Service Check Widget](Service-Check-Widget)
-
-* [Debuging](Debuging)
-
-
 # Development:
 TODO
 ## Widget development
@@ -128,3 +207,6 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
 
 #### `config.json` will be persistent even after new docker container was created.
 #### No automatic feature for backup config is currently implemented.
+
+
+* [Debuging](Debuging)

@@ -22,6 +22,6 @@
         * [World Clock](#World_Clock)
 3. [Development](#Development)
     1. [Widget development](#Widget-development)
-        * Backend
-        * Frontend
+        * [Backend](#Backend)
+        * [Frontend](#Frontend)
 4. [Backup](#Backup)
