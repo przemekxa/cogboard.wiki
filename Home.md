@@ -40,6 +40,9 @@ Initialize docker with command below:
 
 `./gradlew`
 
+3. If you want to debug Cogboard the debug port is: **18092**, more info about
+debugging can be found in [Debugging](#Debugging)
+
 # Configuration
 
 * [Web Socket Config](web-socket-configuration)
