@@ -45,7 +45,11 @@ debugging can be found in [Debugging](#Debugging)
 
 # Configuration
 
-* [Web Socket Config](web-socket-configuration)
+### Web Socket Configuration
+
+You can configure port for Web Socket connection
+
+Edit file `gradle.properties` and change `ws.port` property
 
 ## Endpoints
 

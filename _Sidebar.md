@@ -6,6 +6,7 @@
     2. [Basic Installation](#Basic-Installation)
     3. [Developer Setup](#Developer-Setup)
 2. [Configuration](#Configuration)
+        * [Web Socket Configuration](#Web-Socket_con)
     1. [Endpoints](#Endpoints)
     2. [Credentials](#Credentials)
 3. [Widgets](#Widgets)
