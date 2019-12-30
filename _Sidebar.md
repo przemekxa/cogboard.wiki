@@ -27,6 +27,8 @@
         * [Frontend](#Frontend)
         * [Backend](#Backend-optional)
         * [Debugging](#Debugging)
+    2. [Automated Functional Tests](#Automated-functional-tests)
+        * [Running tests](#Running-tests)
 5. [Backup](#Backup)
 6. [Additional Info](#Additional-Info)
     1. [Stack](#Stack)

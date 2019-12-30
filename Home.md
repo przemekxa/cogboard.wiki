@@ -323,11 +323,11 @@ RUN sed -i 's/suspend=n/suspend=y/g' /usr/local/knotx/bin/knotx
 
 **IMPORTANT !** - Make sure that `CMD [ "knotx", "run-knotx" ]` is a last command in `Dockerfile`
 
-### Automation
+## Automated Functional Tests
 
-#### Running tests
+### Running tests
 
-##### CLI
+#### CLI
 
 There are couple of options. First one is using gradle:
 
@@ -344,7 +344,7 @@ Spec customization is not currently implemented in gradle wrapper. If you want t
 <sup>2</sup> - provide spec file(s) to be launched. By default all specs are run.
 
 
-##### GUI
+#### GUI
 To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
 
 `npx cypress open` in the `/functional/cypress-tests` directory
