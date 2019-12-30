@@ -1,6 +1,6 @@
 1. [Getting started](#getting-started)
     1. [Prerequisites](#Prerequisites)
-        * [Windows](#Windows)
+        * [Windows/Mac](#Windows/Mac)
         * [Mac](#Mac)
         * [Linux](#Linux)
     2. [Installation](#Installation)

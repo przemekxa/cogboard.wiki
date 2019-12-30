@@ -2,15 +2,7 @@
 
 ## Prerequisites
 
-### Windows
-
-* [Docker desktop](https://www.docker.com/products/docker-desktop) installed
-
-Initialize docker with command below:
-
-`docker swarm init`
-
-### Mac
+### Windows / Mac
 
 * [Docker desktop](https://www.docker.com/products/docker-desktop) installed
 
@@ -291,7 +283,7 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
 
 #### All files in `mnt` folder will be persistent even after new docker container was created.
 
-# Info
+# Additional Info
 
 ## Stack
  * Platform: [Docker](https://www.docker.com/) and [Knot.x](http://knotx.io/)
