@@ -31,14 +31,23 @@ Initialize docker with command below:
 `docker stack rm cogboard` - use to un-deploy
 
 # Configuration
+
 * [Web Socket Config](web-socket-configuration)
+
 ## Endpoints
+
 TODO
+
 ## Credentials
+
 TODO
-## Widgets
-### AEM Bundle Info
-### AEM Healthcheck
+
+# Widgets
+
+## AEM Bundle Info
+
+## AEM Healthcheck
+
 #### Configuration:
 
 - `Endpoint` - choose AEM endpoint
@@ -49,7 +58,9 @@ TODO
 `cogboard-webapp/src/constants/index.js#AEM_HEALTH_CHECKS` constant.
 
 ###### Tested on AEM v.6.5
-### Bamboo Deployment
+
+## Bamboo Deployment
+
 #### Configuration:
 
 - `Endpoint` - choose configured Bamboo endpoint
@@ -65,7 +76,9 @@ TODO
    - In URL you will find `ID` number >> <bamboo_host>/deploy/viewEnvironment.action?id=1234567
 
 ###### Tested on Bamboo v.6.1.1
-### Bamboo Plan
+
+## Bamboo Plan
+
 #### Configuration:
 
 - `Endpoint` - choose configured Bamboo endpoint
@@ -80,7 +93,9 @@ TODO
    - In URL you will find `ID` number >> <bamboo_host>/browse/CSOI-SDFAPTAS
 
 ###### Tested on Bamboo v.6.1.1
-### Checkbox
+
+## Checkbox
+
 #### Description:
 
 Widget displays one of three status icons:
@@ -90,18 +105,25 @@ Widget displays one of three status icons:
 - indeterminate (indeterminate checkbox icon)
 
 User can toggle widget state by clicking its area.
+
 #### Configuration:
+
 No additional configuration needed
-### Iframe Embed
+
+## Iframe Embed
+
 #### Configuration:
+
 * `URL` - url of a page that will be embedded as an iframe in a widget  
 example: `https://www.youtube.com/embed/uBP9K2QJSSs`
-### Jenkins Job
+
+## Jenkins Job
+
 #### Configuration:
+
 * `Endpoint` - choose Jenkins endpoint*
 * `Schedule Period` - time interval between executions | recommended: `300000` (5min)
 * `Path` - path to the job | example: `/job/ProjectName/job/build-name`
-
 
 `*` example Jenkins Endpoint props:
 ```js
@@ -114,7 +136,9 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
     password: "pass"
   }
 ```
-### Service Check
+
+## Service Check
+
 #### Configuration:
 
 - `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
@@ -135,8 +159,11 @@ Widget displays:
   - `NOT MATCH` - response not includes expected reponse fragment
   - `OK` - when expected response body remains empty
 - Response body message - in a popover after hover a mouse over reponse status
-### SonarQube
+
+## SonarQube
+
 #### Configuration:
+
 * `Endpoint` - choose Jenkins endpoint*
 * `Schedule Period` - time interval between executions | recommended: `300000` (5min)
 * `Key` - project key | example: `com.cognifide.zg:com.cognifide.zg:stable`
@@ -144,6 +171,7 @@ Widget displays:
 * `Metrics` - choose metrics which you would like to show
 
 #### Where to find `Key` and `Index` ?
+
 1. Go to `<sonarqube_host>/dashboard/index`
 2. Click on project from list
 3. Project page opens:  
@@ -161,15 +189,20 @@ Widget displays:
     password: "pass"
   }
 ```
-### Text
+
+## Text
+
 #### Configuration:
 - `Text` - any text
 - `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
 - `Vertical Text` - rotate text by 90 degrees >> default: `false`
-### Whitespace
+## Whitespace
+
 #### Configuration:
+
 No additional configuration needed
-### World Clock
+## World Clock
+
 #### Description:
 
 Widget displays current time and date of the specific timezone
@@ -295,6 +328,7 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
  * Build with: [Gradle](https://gradle.org/)
  
 ## Tips
+
 #### 1. Error while deploying Cogboard container
 
 If You see similar error while deploying Cogboard:
