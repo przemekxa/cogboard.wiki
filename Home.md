@@ -272,11 +272,11 @@ Also you must update `cogboard-webapp/src/components/widgets/index.js` and regis
 `// TODO`
 
 ### Backend (optional)
-When widget doesn't do anything on backed and just displays fields given in configuration then backend part is not required.
+When widget just displays fields given in configuration then backend part is not required.
 
 #### Add new Widget Class
 
-All available widgets are listed in `com.cognifide.cogboard.widget.type` package. Create new Kotlin class for new widget. Remember to keep filename convention - WidgetNameWidget.kt. Widget should extend `BaseWidget` or `AsyncWidget`. Use `AsyncWidget` when widget is communicating with 3rd party data source, `BaseWidget` otherwise.
+All available widgets are listed in `com.cognifide.cogboard.widget.type` package. Create new Kotlin class for new widget. Remember to keep filename convention - WidgetNameWidget.kt. Widget should extend `BaseWidget` or `AsyncWidget`. Use `AsyncWidget` when widget is communicating with 3rd party data source, otherwise - `BaseWidget`.
 
 Example:
 ```kotlin
@@ -322,6 +322,32 @@ RUN sed -i 's/suspend=n/suspend=y/g' /usr/local/knotx/bin/knotx
 
 
 **IMPORTANT !** - Make sure that `CMD [ "knotx", "run-knotx" ]` is a last command in `Dockerfile`
+
+## Automated Functional Tests
+
+### Running tests
+
+#### CLI
+
+There are couple of options. First one is using gradle:
+
+`./gradlew functionalTests` - will launch all specs with local environment configuration.
+
+To override environment add `-DcypressEnv=envName` system property. It will make cypress run with config named `envName.json` under `functional/cypress-tests/cypress/config` directory. Make sure it is there.
+
+Spec customization is not currently implemented in gradle wrapper. If you want to run specific tests only, use cypress explictitly:
+
+`npx cypress run [--config-file path/to/config.json]`<sup>1</sup>`[--spec path/to/spec.js]`<sup>2</sup> from the `functional/cypress-tests` directory.
+
+<sup>1</sup> - provide custom config file path. By default it will use `functional/cypress-tests/cypress.json`
+
+<sup>2</sup> - provide spec file(s) to be launched. By default all specs are run.
+
+
+#### GUI
+To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
+
+`npx cypress open` in the `/functional/cypress-tests` directory
 
 # Backup
 Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
