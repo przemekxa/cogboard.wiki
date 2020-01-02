@@ -207,6 +207,8 @@ Widget displays:
   }
 ```
 
+###### Tested on SonarQube v.5.6.6
+
 ## Text
 
 #### Configuration:
