@@ -53,11 +53,31 @@ Edit file `gradle.properties` and change `ws.port` property
 
 ## Endpoints
 
-TODO
+Go into settings
+
+![Settings](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/settings.png?raw=true)
+
+Click 'ADD ENDPOINT'
+
+![Settings2](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/settings2.png?raw=true)
+
+Enter your your endpoint data
+
+![Endpoint](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/endpoint.png?raw=true)
 
 ## Credentials
 
-TODO
+Go into settings
+
+![Settings](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/settings.png?raw=true)
+
+Switch tab to 'CREDENTIALS' and click 'ADD CREDENTIAL'
+
+![Settings2](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/settings2.png?raw=true)
+
+Enter your your new credentials data
+
+![Endpoint](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/credential.png?raw=true)
 
 # Widgets
 
@@ -68,7 +88,7 @@ TODO
 #### Configuration:
 
 - `Endpoint` - choose AEM endpoint
-- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `Schedule Period` - time interval between executions >> recommended: `300` (5min)
 - `Health Checks` - choose health checks which you would like to show\*
 
 `*` There are other health checks available in AEM. If other checks are desirable they can be added easily by contributing to:
@@ -81,7 +101,7 @@ TODO
 #### Configuration:
 
 - `Endpoint` - choose configured Bamboo endpoint
-- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `Schedule Period` - time interval between executions >> recommended: `300` (5min)
 - `ID` - choose deployment which you would like to show
 
 #### Where to find `ID` ?
@@ -99,7 +119,7 @@ TODO
 #### Configuration:
 
 - `Endpoint` - choose configured Bamboo endpoint
-- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `Schedule Period` - time interval between executions >> recommended: `300` (5min)
 - `ID` - choose plan you would like to show
 
 #### Where to find `ID` ?
@@ -127,6 +147,12 @@ User can toggle widget state by clicking its area.
 
 No additional configuration needed
 
+## Example
+
+#### Configuration:
+
+* `Schedule Period` - time interval between executions | recommended: `300` (5min)
+
 ## Iframe Embed
 
 #### Configuration:
@@ -139,7 +165,7 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
 #### Configuration:
 
 * `Endpoint` - choose Jenkins endpoint*
-* `Schedule Period` - time interval between executions | recommended: `300000` (5min)
+* `Schedule Period` - time interval between executions | recommended: `300` (5min)
 * `Path` - path to the job | example: `/job/ProjectName/job/build-name`
 
 `*` example Jenkins Endpoint props:
@@ -158,11 +184,10 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
 
 #### Configuration:
 
-- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `Schedule Period` - time interval between executions >> recommended: `300` (5min)
 - `Request Method` - choose request method >> `GET | PUT | POST | DELETE`
 - `Endpoint` - choose service endpoint
 - `Path` - service url >> example: `/login`
-- `Request Body` - Optional field for `PUT` and `POST` requests (empty or in Json format >> example: `{ "user": "test", "password": "test" }`)
 - `Response body fragment` - response body fragment that is expected for this service
 - `Expected Status Code` - status code that is expected for this service >> default: `200`
 
@@ -182,7 +207,7 @@ Widget displays:
 #### Configuration:
 
 * `Endpoint` - choose Jenkins endpoint*
-* `Schedule Period` - time interval between executions | recommended: `300000` (5min)
+* `Schedule Period` - time interval between executions | recommended: `300` (5min)
 * `Key` - project key | example: `com.cognifide.zg:com.cognifide.zg:stable`
 * `ID` - dashboard id| example: `68496`
 * `Metrics` - choose metrics which you would like to show
@@ -212,7 +237,7 @@ Widget displays:
 ## Text
 
 #### Configuration:
-- `Text` - any text
+- `Text` - any text (multiple lines allowed)
 - `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
 - `Vertical Text` - rotate text by 90 degrees >> default: `false`
 ## Whitespace
@@ -381,12 +406,3 @@ If You see similar error while deploying Cogboard:
 ```bash
 Failed to deploy 'cogboard Image id: cogboard/cogboard-app': com.github.dockerjava.api.exception.InternalServerErrorException: {"message":"error while creating mount source path '/host_mnt/c/Users/user.name/.workspace/cogboard/mnt': mkdir /host_mnt/c: file exists"
 ```
-
-If you recently changed your AD password.
-
-##### Try to restart `Docker Desktop` so it will ask You for AD credentials to access local filesystem.
-
----
-
-
-* [Debuging](Debuging)
