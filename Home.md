@@ -53,35 +53,28 @@ Edit file `gradle.properties` and change `ws.port` property
 
 ## Endpoints
 
-Go into settings
+1. Go into settings
 
-![Settings](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/settings.png?raw=true)
+2. Click 'ADD ENDPOINT'
 
-Click 'ADD ENDPOINT'
-
-![Settings2](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/settings2.png?raw=true)
-
-Enter your your endpoint data
-
-![Endpoint](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/endpoint.png?raw=true)
+3. Enter your your endpoint data
 
 ## Credentials
 
-Go into settings
+1. Go into settings
 
-![Settings](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/settings.png?raw=true)
+2. Switch tab to 'CREDENTIALS' and click 'ADD CREDENTIAL'
 
-Switch tab to 'CREDENTIALS' and click 'ADD CREDENTIAL'
-
-![Settings2](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/settings2.png?raw=true)
-
-Enter your your new credentials data
-
-![Endpoint](https://github.com/Cognifide/cogboard/blob/clan6-256-cogboard-readme/docs/images/credential.png?raw=true)
+3. Enter your your new credentials data
 
 # Widgets
 
+All widgets have `General` tab and some of them have separate tab
+with settings specific to the widget
+
 ## AEM Bundle Info
+
+TODO
 
 ## AEM Healthcheck
 
@@ -175,8 +168,7 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
     label: "Jenkins Endpoint",
     url: "http://internal.url or http://ip.address",
     publicUrl: "https://external.url",
-    user: "user.name",
-    password: "pass"
+    credentials: "credential2"
   }
 ```
 
@@ -188,7 +180,7 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
 - `Request Method` - choose request method >> `GET | PUT | POST | DELETE`
 - `Endpoint` - choose service endpoint
 - `Path` - service url >> example: `/login`
-- `Response body fragment` - response body fragment that is expected for this service
+- `Response Body Fragment` - response body fragment that is expected for this service
 - `Expected Status Code` - status code that is expected for this service >> default: `200`
 
 #### Presentation
@@ -206,10 +198,10 @@ Widget displays:
 
 #### Configuration:
 
+* `SonarQube Version` - 7.x or 5.x supported
 * `Endpoint` - choose Jenkins endpoint*
 * `Schedule Period` - time interval between executions | recommended: `300` (5min)
 * `Key` - project key | example: `com.cognifide.zg:com.cognifide.zg:stable`
-* `ID` - dashboard id| example: `68496`
 * `Metrics` - choose metrics which you would like to show
 
 #### Where to find `Key` and `Index` ?
@@ -241,6 +233,10 @@ Widget displays:
 - `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
 - `Vertical Text` - rotate text by 90 degrees >> default: `false`
 ## Whitespace
+
+#### Description:
+
+Creates a blank space between widgets
 
 #### Configuration:
 
