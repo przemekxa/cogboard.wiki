@@ -51,6 +51,24 @@ You can configure port for Web Socket connection
 
 Edit file `gradle.properties` and change `ws.port` property
 
+## Boards 
+
+### Adding New Board
+
+1. Open Board menu (first icon)
+
+2. Click the '+' icon
+
+3. Configure your new board and click 'SAVE'
+
+### Deleting Boards
+
+1. Open Board menu (first icon)
+
+2. Click the bin icon on the board you want to delete
+
+3. Confirm
+
 ## Endpoints
 
 1. Go into settings
@@ -232,7 +250,7 @@ Widget displays:
 - `Text` - any text (multiple lines allowed)
 - `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
 - `Vertical Text` - rotate text by 90 degrees >> default: `false`
-## Whitespace
+## White space
 
 #### Description:
 
