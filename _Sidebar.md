@@ -23,7 +23,7 @@
     8. [Service Check](#Service-Check)
     9. [SonarQube](#SonarQube)
     10. [Text](#Text)
-    11. [Whitespace](#Whitespace)
+    11. [White space](#White-space)
     12. [World Clock](#World-Clock)
 4. [Development](#Development)
     1. [Widget development](#Widget-development)
