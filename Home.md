@@ -6,10 +6,6 @@
 
 * [Docker desktop](https://www.docker.com/products/docker-desktop) installed
 
-Initialize docker with command below:
-
-`docker swarm init`
-
 ### Linux
 
 * [Docker](https://www.docker.com/) installed
