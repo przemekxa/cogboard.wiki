@@ -252,7 +252,7 @@ Widget displays:
 - `Text` - any text (multiple lines allowed)
 - `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
 - `Vertical Text` - rotate text by 90 degrees >> default: `false`
-## White space
+## White Space
 
 #### Description:
 
