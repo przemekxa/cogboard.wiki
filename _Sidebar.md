@@ -9,6 +9,7 @@
     2. [Boards](#Boards)
         * [Adding New Boards](#Adding-New-Boards)
         * [Deleting Boards](#Deleting-Boards)
+        * [Auto Switch](#Auto-Switch)
     3. [Endpoints](#Endpoints)
     4. [Credentials](#Credentials)
 3. [Widgets](#Widgets)

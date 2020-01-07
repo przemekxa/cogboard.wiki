@@ -69,6 +69,12 @@ Edit file `gradle.properties` and change `ws.port` property
 
 3. Confirm
 
+### Auto Switch
+
+If atleast two boards have 'Auto Switch' option turned on you can automatically switch
+currently displayed board by setting up 'Switch Interval' for every board and using the
+Auto Switch menu on the upper right corner.
+
 ## Endpoints
 
 1. Go into settings
