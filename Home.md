@@ -6,10 +6,6 @@
 
 * [Docker desktop](https://www.docker.com/products/docker-desktop) installed
 
-Initialize docker with command below:
-
-`docker swarm init`
-
 ### Linux
 
 * [Docker](https://www.docker.com/) installed
@@ -415,6 +411,8 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
  * Webapp: [React JS](https://reactjs.org/)
  * Webapp UI: [Material UI](https://material-ui.com/)
  * Webapp model: [Redux](https://redux.js.org/)
+ * Automated tests Frontend: [Cypress](https://www.cypress.io/) 
+ * Automated tests Mocks: [WireMock](http://wiremock.org/)
  * Build with: [Gradle](https://gradle.org/)
  
 ## Tips
