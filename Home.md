@@ -53,7 +53,7 @@ Edit file `gradle.properties` and change `ws.port` property
 
 ## Boards 
 
-### Adding New Board
+### Adding New Boards
 
 1. Open Board menu (first icon)
 
