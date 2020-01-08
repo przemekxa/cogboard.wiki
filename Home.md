@@ -428,7 +428,7 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
  
 ## Tips
 
-#### 1. Error while deploying Cogboard container
+#### Error while deploying Cogboard container
 
 If You see similar error while deploying Cogboard:
 
@@ -439,7 +439,7 @@ If you recently changed your AD password.
 
 Try to restart Docker Desktop so it will ask You for AD credentials to access local filesystem.
 
-#### 2. Changing default port
+#### Changing default port
 
 ##### 1. Basic installation
 
