@@ -323,7 +323,7 @@ export default DefaultWidget;
 
 Also you must update `cogboard-webapp/src/components/widgets/index.js` and register your new widget.
 
-Example:
+**Example:**
 
 ```javascript
 const widgetTypes = {
@@ -336,6 +336,14 @@ const widgetTypes = {
 };
 ```
 
+**Configuration:**
+
+* `name` - name shown in widget type dialog field
+* `component` - React component used for this widget
+* (optional) `dialogFields` - dialog fields used for widget configuration
+* (optional) `showUpdateTime` - display time of a last widget data update
+* (optional) `validationConstraints` - constraints for dialog fields that prevent inputting incorrect data
+
 #### Create custom dialog fields (optional)
 
 If your widget needs specific data to function correctly, you can create custom dialog fields using which user can input necessary information.
@@ -344,11 +352,11 @@ If your widget needs specific data to function correctly, you can create custom 
 
 2. Register dialog field in `cogboard-webapp/src/components/widgets/dialogFields/index.js`
 
-    Example:
+    **Example:**
 
     ```javascript
     const dialogFields = {
-      // Other dialog fields
+      // Other custom dialog fields
       MyField: {
         component: MyField,
         name: 'myField',
@@ -357,6 +365,14 @@ If your widget needs specific data to function correctly, you can create custom 
       }
     };
     ```
+
+    **Configuration:**
+    * `name` - name under which field will be registered in form data
+    * `component` - React component used for this dialog field
+    * `label` - label shown in widget configuration dialog
+    * `validator` - function which validates inputted data
+    * (optional) `initialValue` - default value for a dialog field
+    * other unmentioned optional properties like `min`, `max` etc.
 
 ### Backend (optional)
 When widget just displays fields given in configuration then backend part is not required.
