@@ -88,6 +88,8 @@ Auto Switch menu on the upper right corner.
 
 3. Enter your your new credentials data
 
+***
+
 # Widgets
 
 All widgets have `General` tab and some of them have separate tab
@@ -283,7 +285,9 @@ Widget displays current time and date of the specific timezone
 - `Display date` - check if date should be displayed
 - `Display time` - check if time should be displayed
 - `Text Size` - choose size of date and time
-        
+
+***
+
 # Development
 
 ## Widget development
@@ -441,6 +445,8 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
 * In order to backup files copy files from `mnt` folder somewhere safe.
 
 #### All files in `mnt` folder will be persistent even after new docker container was created.
+
+***
 
 # Additional Info
 
