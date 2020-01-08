@@ -320,8 +320,40 @@ export default DefaultWidget;
 
 Also you must update `cogboard-webapp/src/components/widgets/index.js` and register your new widget.
 
+Example:
+
+```javascript
+const widgetTypes = {
+  // Other widgets
+  MyWidget: {
+    name: 'My Widget',
+    component: MyWidget,
+    showUpdateTime: true
+  }
+};
+```
+
 #### Create custom dialog fields (optional)
-`// TODO`
+
+If your widget needs specific data to function correctly, you can create custom dialog fields using which user can input necessary information.
+
+1. Create custom dialog field component in `cogboard-webapp/src/components/widgets/dialogFields`
+
+2. Register dialog field in `cogboard-webapp/src/components/widgets/dialogFields/index.js`
+
+    Example:
+
+    ```javascript
+    const dialogFields = {
+      // Other dialog fields
+      MyField: {
+        component: MyField,
+        name: 'myField',
+        label: 'My Field',
+        validator: () => string().required(vm.FIELD_REQUIRED())
+      }
+    };
+    ```
 
 ### Backend (optional)
 When widget just displays fields given in configuration then backend part is not required.
