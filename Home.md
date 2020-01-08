@@ -426,7 +426,13 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
  * Automated tests Mocks: [WireMock](http://wiremock.org/)
  * Build with: [Gradle](https://gradle.org/)
  
-## Tips
+## Tips & Tricks
+
+#### Changing default port
+
+1. Edit `cogboard-compose.yml` from the downloaded archive (or repository)
+
+2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`
 
 #### Error while deploying Cogboard container
 
@@ -438,9 +444,3 @@ Failed to deploy 'cogboard Image id: cogboard/cogboard-app': com.github.dockerja
 If you recently changed your AD password.
 
 Try to restart Docker Desktop so it will ask You for AD credentials to access local filesystem.
-
-#### Changing default port
-
-1. Edit `cogboard-compose.yml` from the downloaded archive (or repository)
-
-2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`
