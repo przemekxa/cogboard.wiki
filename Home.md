@@ -434,6 +434,8 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
 
 2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`
 
+3. Redeploy Cogboard
+
 #### Error while deploying Cogboard container
 
 If You see similar error while deploying Cogboard:
