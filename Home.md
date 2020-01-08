@@ -98,7 +98,14 @@ with settings specific to the widget
 
 ## AEM Bundle Info
 
-TODO
+#### Configuration:
+
+- `Endpoint` - choose AEM endpoint
+- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `Error threshold for 'resolved' bundles` - how many bundles with status `resolved` are needed to throw an error instead of warning
+- `Error threshold for 'installed' bundles` - how many bundles with status `installed` are needed to throw an error instead of warning
+- `Excluded bundles` - list of bundles to be ignored when calculating widget status; can be either display name or symbolic name.
+    Excluded bundles will be put in a separate section, with option to view them all (including statuses).
 
 ## AEM Healthcheck
 
@@ -256,7 +263,7 @@ Widget displays:
 - `Text` - any text (multiple lines allowed)
 - `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
 - `Vertical Text` - rotate text by 90 degrees >> default: `false`
-## White space
+## White Space
 
 #### Description:
 
