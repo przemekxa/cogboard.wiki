@@ -30,7 +30,7 @@ Initialize docker with command below:
 
 to un-deploy use: `docker stack rm cogboard` 
 
-[Running Cogboard on port other than 80](#Changing-Default-Port)
+Running Cogboard on different port see [Changing default port](#Changing-Default-Port) section.
 
 ### Developer Setup
 
