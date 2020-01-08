@@ -1,7 +1,5 @@
 1. [Getting started](#getting-started)
     1. [Prerequisites](#Prerequisites)
-        * [Windows/Mac](#Windows--Mac)
-        * [Linux](#Linux)
     2. [Basic Installation](#Basic-Installation)
     3. [Developer Setup](#Developer-Setup)
 2. [Configuration](#Configuration)
