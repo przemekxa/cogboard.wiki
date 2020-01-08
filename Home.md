@@ -30,8 +30,6 @@ Initialize docker with command below:
 
 to un-deploy use: `docker stack rm cogboard` 
 
-Running Cogboard on different port see [Changing default port](#Changing-Default-Port) section.
-
 ### Developer Setup
 
 1. Clone Cogboard repository 
@@ -42,10 +40,9 @@ Running Cogboard on different port see [Changing default port](#Changing-Default
 
 `./gradlew`
 
-3. If you want to debug Cogboard the debug port is: **18092**, more info about
-debugging can be found in [Debugging](#Debugging)
+3. For debugging see [Debugging](#Debugging) wiki section.
 
-[Running Cogboard on port other than 80](#Changing-Default-Port)
+#### Running Cogboard on different port see [Changing default port](#Changing-Default-Port) wiki section.
 
 # Configuration
 
