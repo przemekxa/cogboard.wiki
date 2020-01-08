@@ -26,6 +26,8 @@ Initialize docker with command below:
 
 `docker stack rm cogboard` - use to un-deploy
 
+[Running Cogboard on port other than 80](#Changing-Default-Port)
+
 ### Developer Setup
 
 1. Clone Cogboard repository 
@@ -38,6 +40,8 @@ Initialize docker with command below:
 
 3. If you want to debug Cogboard the debug port is: **18092**, more info about
 debugging can be found in [Debugging](#Debugging)
+
+[Running Cogboard on port other than 80](#Changing-Default-Port)
 
 # Configuration
 
@@ -427,3 +431,17 @@ Failed to deploy 'cogboard Image id: cogboard/cogboard-app': com.github.dockerja
 If you recently changed your AD password.
 
 Try to restart Docker Desktop so it will ask You for AD credentials to access local filesystem.
+
+#### 2. Changing default port
+
+##### 1. Basic installation
+
+1. Edit `cogboard-compose.yml` from the downloaded archive
+
+2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`
+
+##### 2. Developer setup
+
+1. Open `cogboard-compose.yml` from root directory of the downloaded repository
+
+2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`

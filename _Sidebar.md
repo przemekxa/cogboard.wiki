@@ -36,3 +36,5 @@
 6. [Additional Info](#Additional-Info)
     1. [Stack](#Stack)
     2. [Tips](#Tips)
+        * [Error while deploying Cogboard container](#Error-while-deploying-Cogboard-Container)
+        * [Changing default port](#Changing-default-port)
