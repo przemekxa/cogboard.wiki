@@ -1,5 +1,5 @@
 1. [Getting started](#getting-started)
-    * [Prerequisites](#Prerequisites)
+  * [Prerequisites](#Prerequisites)
     * [Basic Installation](#Basic-Installation)
     * [Developer Setup](#Developer-Setup)
 2. [Configuration](#Configuration)
