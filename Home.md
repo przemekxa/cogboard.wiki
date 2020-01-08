@@ -28,7 +28,7 @@ Initialize docker with command below:
 
 `docker stack deploy -c ./cogboard-compose.yml cogboard`
 
-`docker stack rm cogboard` - use to un-deploy
+to un-deploy use: `docker stack rm cogboard` 
 
 [Running Cogboard on port other than 80](#Changing-Default-Port)
 
