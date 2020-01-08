@@ -441,14 +441,6 @@ Try to restart Docker Desktop so it will ask You for AD credentials to access lo
 
 #### Changing default port
 
-##### 1. Basic installation
-
-1. Edit `cogboard-compose.yml` from the downloaded archive
-
-2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`
-
-##### 2. Developer setup
-
-1. Open `cogboard-compose.yml` from root directory of the downloaded repository
+1. Edit `cogboard-compose.yml` from the downloaded archive (or repository)
 
 2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`
