@@ -2,13 +2,17 @@
 
 ## Prerequisites
 
-### Windows / Mac
+### Local environment
+
+#### Windows / Mac
 
 * [Docker desktop](https://www.docker.com/products/docker-desktop) installed
 
-### Linux
+#### Linux
 
 * [Docker](https://www.docker.com/) installed
+
+### Initialized Docker Swarm
 
 Initialize docker with command below:
 
