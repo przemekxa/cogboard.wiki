@@ -28,5 +28,5 @@
 6. [Additional Info](#Additional-Info)
    * [Stack](#Stack)
    * [Tips & Tricks](#Tips--Tricks)
-       * [Changing default port](#Changing-default-port)
-       * [Error while deploying Cogboard container](#Error-while-deploying-Cogboard-Container)
+       * [Port change](#Changing-default-port)
+       * [Known Errors](#Error-while-deploying-Cogboard-Container)
