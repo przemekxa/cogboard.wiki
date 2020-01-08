@@ -44,6 +44,8 @@ to un-deploy use: `docker stack rm cogboard`
 
 #### Running Cogboard on different port see [Changing default port](#Changing-Default-Port) wiki section.
 
+***
+
 # Configuration
 
 ## Boards 
