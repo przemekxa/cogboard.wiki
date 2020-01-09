@@ -459,7 +459,7 @@ To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
 
 ## Concurrent Configuration
 **Important:** There is no mechanism to merge configuration when two admins are making changes to boards and widgets.
-In order to prevent data lost only one admin should work at one time. When second admin want to make changes he need to make sure that previous one saved his changes. He should than refresh Cogboard before making his changes.
+In order to prevent data lost only one admin should work at one time. When second admin want to make changes he need to make sure that previous one saved his changes. He should then refresh Cogboard before making his changes.
 
 ***
 
