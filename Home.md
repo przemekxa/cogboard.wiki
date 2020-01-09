@@ -155,6 +155,10 @@ Widget displays one of three status icons:
 
 User can toggle widget state by clicking its area.
 
+State can also be updated by sending a POST request to content update endpoint: `/api/widget/contentUpdate`
+The body of the request should have the following structure:
+
+
 #### Configuration:
 
 No additional configuration needed
