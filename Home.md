@@ -1,7 +1,7 @@
 # Getting started
 
 ## Installation
-1. Make sure that some Java JDK is installed. Tested on [AdoptOpenJDK](https://adoptopenjdk.net/)
+1. Make sure that some Java JDK is installed (tested on [AdoptOpenJDK](https://adoptopenjdk.net/))
 
 2. Install docker:
     * Windows / Mac use: [Docker desktop](https://www.docker.com/products/docker-desktop)
@@ -41,7 +41,9 @@ git clone https://github.com/Cognifide/cogboard.git
 
 2. Click the '+' icon
 
-3. Configure your new board and click 'SAVE'
+3. Configure your new board and click 'OK'
+
+4. Click 'SAVE' (bottom right corner)
 
 ### Deleting Boards
 
@@ -253,11 +255,12 @@ Widget displays:
 
 #### Description:
 
-Creates a blank space between widgets
+Creates a blank space between widgets.
 
 #### Configuration:
 
-No additional configuration needed
+No additional configuration needed. This widget is invisible when user logged out.
+
 ## World Clock
 
 #### Description:
