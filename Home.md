@@ -2,13 +2,17 @@
 
 ## Prerequisites
 
-### Windows / Mac
+### Local environment
+
+#### Windows / Mac
 
 * [Docker desktop](https://www.docker.com/products/docker-desktop) installed
 
-### Linux
+#### Linux
 
 * [Docker](https://www.docker.com/) installed
+
+### Initialized Docker Swarm
 
 Initialize docker with command below:
 
@@ -24,9 +28,7 @@ Initialize docker with command below:
 
 `docker stack deploy -c ./cogboard-compose.yml cogboard`
 
-`docker stack rm cogboard` - use to un-deploy
-
-[Running Cogboard on port other than 80](#Changing-Default-Port)
+to un-deploy use: `docker stack rm cogboard` 
 
 ### Developer Setup
 
@@ -38,18 +40,13 @@ Initialize docker with command below:
 
 `./gradlew`
 
-3. If you want to debug Cogboard the debug port is: **18092**, more info about
-debugging can be found in [Debugging](#Debugging)
+3. For debugging see [Debugging](#Debugging) wiki section.
 
-[Running Cogboard on port other than 80](#Changing-Default-Port)
+#### Running Cogboard on different port see [Changing default port](#Changing-Default-Port) wiki section.
+
+***
 
 # Configuration
-
-### Web Socket Configuration
-
-You can configure port for Web Socket connection
-
-Edit file `gradle.properties` and change `ws.port` property
 
 ## Boards 
 
@@ -91,6 +88,8 @@ Auto Switch menu on the upper right corner.
 
 3. Enter your your new credentials data
 
+***
+
 # Widgets
 
 All widgets have `General` tab and some of them have separate tab
@@ -101,11 +100,13 @@ with settings specific to the widget
 #### Configuration:
 
 - `Endpoint` - choose AEM endpoint
-- `Schedule Period` - time interval between executions >> recommended: `300000` (5min)
+- `Schedule Period` - time interval between executions >> recommended: `300` (5min)
 - `Error threshold for 'resolved' bundles` - how many bundles with status `resolved` are needed to throw an error instead of warning
 - `Error threshold for 'installed' bundles` - how many bundles with status `installed` are needed to throw an error instead of warning
 - `Excluded bundles` - list of bundles to be ignored when calculating widget status; can be either display name or symbolic name.
     Excluded bundles will be put in a separate section, with option to view them all (including statuses).
+
+###### Tested on AEM 6.5 & 6.4, should work on all modern/recent-ish versions
 
 ## AEM Healthcheck
 
@@ -286,7 +287,9 @@ Widget displays current time and date of the specific timezone
 - `Display date` - check if date should be displayed
 - `Display time` - check if time should be displayed
 - `Text Size` - choose size of date and time
-        
+
+***
+
 # Development
 
 ## Widget development
@@ -322,8 +325,56 @@ export default DefaultWidget;
 
 Also you must update `cogboard-webapp/src/components/widgets/index.js` and register your new widget.
 
+**Example:**
+
+```javascript
+const widgetTypes = {
+  // Other widgets
+  MyWidget: {
+    name: 'My Widget',
+    component: MyWidget,
+    showUpdateTime: true
+  }
+};
+```
+
+**Configuration:**
+
+* `name` - name shown in widget type dialog field
+* `component` - React component used for this widget
+* (optional) `dialogFields` - dialog fields used for widget configuration
+* (optional) `showUpdateTime` - display time of a last widget data update
+* (optional) `validationConstraints` - constraints for dialog fields that prevent inputting incorrect data
+
 #### Create custom dialog fields (optional)
-`// TODO`
+
+If your widget needs specific data to function correctly, you can create custom dialog fields using which user can input necessary information.
+
+1. Create custom dialog field component in `cogboard-webapp/src/components/widgets/dialogFields`
+
+2. Register dialog field in `cogboard-webapp/src/components/widgets/dialogFields/index.js`
+
+    **Example:**
+
+    ```javascript
+    const dialogFields = {
+      // Other custom dialog fields
+      MyField: {
+        component: MyField,
+        name: 'myField',
+        label: 'My Field',
+        validator: () => string().required(vm.FIELD_REQUIRED())
+      }
+    };
+    ```
+
+    **Configuration:**
+    * `name` - name under which field will be registered in form data
+    * `component` - React component used for this dialog field
+    * `label` - label shown in widget configuration dialog
+    * `validator` - function which validates inputted data
+    * (optional) `initialValue` - default value for a dialog field
+    * other unmentioned optional properties like `min`, `max` etc.
 
 ### Backend (optional)
 When widget just displays fields given in configuration then backend part is not required.
@@ -413,6 +464,8 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
 
 #### All files in `mnt` folder will be persistent even after new docker container was created.
 
+***
+
 # Additional Info
 
 ## Stack
@@ -426,7 +479,15 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
  * Automated tests Mocks: [WireMock](http://wiremock.org/)
  * Build with: [Gradle](https://gradle.org/)
  
-## Tips
+## Tips & Tricks
+
+#### Changing default port
+
+1. Edit `cogboard-compose.yml` from the downloaded archive (or repository)
+
+2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`
+
+3. Redeploy Cogboard
 
 #### Error while deploying Cogboard container
 
