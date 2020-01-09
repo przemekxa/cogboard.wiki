@@ -1,6 +1,5 @@
 1. [Getting started](#getting-started)
    * [Installation](#installation)
-   * [Setup](#setup)
 2. [Configuration](#configuration)
    * [Boards](#boards)
    * [Endpoints](#endpoints)
