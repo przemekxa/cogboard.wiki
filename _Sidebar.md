@@ -1,5 +1,5 @@
 1. [Getting started](#getting-started)
-   * [Prerequisites](#prerequisites)
+   * [Installation](#installation)
    * [Setup](#setup)
 2. [Configuration](#configuration)
    * [Boards](#boards)
