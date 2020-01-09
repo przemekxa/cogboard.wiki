@@ -454,6 +454,15 @@ To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
 
 `npx cypress open` in the `/functional/cypress-tests` directory
 
+***
+# Known Issues
+
+## Concurrent Configuration
+There is no mechanism to merge configuration when two admins are making changes to boards and widgets.
+In order to prevent data lost only one admin should work at one time. When second admin want to make changes he need to make sure that previous one saved his changes. He should than refresh Cogboard before making his changes.
+
+***
+
 # Backup
 Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
 * Config files are stored under `<project_root>/mnt/` folder.  
