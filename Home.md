@@ -1,34 +1,23 @@
 # Getting started
 
-## Prerequisites
+## Installation
+1. Install docker:
+  * Windows / Mac use: [Docker desktop](https://www.docker.com/products/docker-desktop)
+  * Linux use: [Docker](https://www.docker.com/)
 
-### Local environment
-
-#### Windows / Mac
-
-* [Docker desktop](https://www.docker.com/products/docker-desktop) installed
-
-#### Linux
-
-* [Docker](https://www.docker.com/) installed
-
-### Initialized Docker Swarm
-
-Initialize docker with command below:
+2. Initialize docker with command below:
 
 `docker swarm init`
 
-### Setup
-
-1. Clone Cogboard repository 
+3. Clone Cogboard repository 
 
 `git clone https://github.com/Cognifide/cogboard.git`
 
-2. Open the repository and execute the command below from root folder or the repository
+4. Open the repository and execute the command below from root folder or the repository
 
 `./gradlew`
 
-3. For debugging see [Debugging](#Debugging) wiki section.
+#### For debugging see [Debugging](#Debugging) wiki section.
 
 #### Running Cogboard on different port see [Changing default port](#Changing-Default-Port) wiki section.
 
