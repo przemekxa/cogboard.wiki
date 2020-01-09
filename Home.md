@@ -18,19 +18,7 @@ Initialize docker with command below:
 
 `docker swarm init`
 
-### Basic Installation
-
-1. Download [Cogboard](https://github.com/Cognifide/cogboard/raw/master/cogboard.zip)
-
-2. Extract downloaded archive
-
-3. Start Cogboard by executing command below from root folder of extracted archive
-
-`docker stack deploy -c ./cogboard-compose.yml cogboard`
-
-to un-deploy use: `docker stack rm cogboard` 
-
-### Developer Setup
+### Setup
 
 1. Clone Cogboard repository 
 
