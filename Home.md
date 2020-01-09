@@ -1,17 +1,19 @@
 # Getting started
 
 ## Installation
-1. Install docker:
+1. Make sure that some Java JDK is installed. Tested on [AdoptOpenJDK](https://adoptopenjdk.net/)
+
+2. Install docker:
     * Windows / Mac use: [Docker desktop](https://www.docker.com/products/docker-desktop)
     * Linux use: [Docker](https://www.docker.com/)
 
-2. Initialize docker with command below:
+3. Initialize docker with command below:
 
 ```
 docker swarm init
 ```
 
-3. Clone Cogboard repository 
+4. Clone Cogboard repository 
 
 ```
 git clone https://github.com/Cognifide/cogboard.git
