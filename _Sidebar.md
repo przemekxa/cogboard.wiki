@@ -25,7 +25,7 @@
    * [Debugging](#Debugging)
    * [Functional Tests](#Automated-functional-tests)
 5. [Known Issues](#known-issues)
-   * [Concurrent Configuration](#concurrent-configuration)
+   * [Concurrent Configuration](#concurrent-configuration-issue)
 6. [Backup](#Backup)
 7. [Additional Info](#Additional-Info)
    * [Stack](#Stack)
