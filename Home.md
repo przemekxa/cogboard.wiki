@@ -485,7 +485,7 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
 
 1. Edit `cogboard-compose.yml` from the downloaded archive (or repository)
 
-2. Change default `port` from `80:80` to `80:yourNewPort` for example `80:8080`
+2. Change default `port` from `80:80` to `yourNewPort:80` for example `8081:80`
 
 3. Redeploy Cogboard
 
@@ -498,10 +498,4 @@ Failed to deploy 'cogboard Image id: cogboard/cogboard-app': com.github.dockerja
 ```
 If you recently changed your AD password.
 
-Try to restart Docker Desktop so it will ask You for AD credentials to access local filesystem.
-
-#### Changing default port
-
-1. Edit `cogboard-compose.yml` from the downloaded archive (or repository)
-
-2. Change default `port` from `80:80` to `yourNewPort:80` for example `8081:80`
+###### Try to restart Docker Desktop so it will ask You for AD credentials to access local filesystem.
