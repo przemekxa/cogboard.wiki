@@ -156,7 +156,23 @@ Widget displays one of three status icons:
 User can toggle widget state by clicking its area.
 
 State can also be updated by sending a POST request to content update endpoint: `/api/widget/contentUpdate`
-The body of the request should have the following structure:
+
+The JSON body of the request should follow the example structure:
+
+```js
+{
+  "id": "widget17",
+  "content": {
+    "widgetStatus": "CHECKBOX_FAIL"
+  }
+}
+```
+
+Possible values for `widgetStatus` key are:
+
+- CHECKBOX_OK
+- CHECKBOX_FAIL
+- CHECKBOX_UNKNOWN
 
 
 #### Configuration:
