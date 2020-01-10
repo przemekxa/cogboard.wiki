@@ -502,8 +502,10 @@ In order to prevent data lost only one admin should work at one time. When secon
 Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
 * Config files are stored under `<project_root>/mnt/` folder.  
 * `mnt` folder contains:  
+  * `admins.json` - in this file setup of administrators is held
   * `config.json` - in this file setup of boards and widgets is held
-  * `endpoints.json` - in this file setup of endpoints and credentials is held
+  * `credentials.json` - in this file setup credentials is held
+  * `endpoints.json` - in this file setup of endpoints is held
 * In order to backup files copy files from `mnt` folder somewhere safe.
 
 #### All files in `mnt` folder will be persistent even after new docker container was created.
