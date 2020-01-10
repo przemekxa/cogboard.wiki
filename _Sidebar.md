@@ -1,5 +1,6 @@
 1. [Getting started](#getting-started)
    * [Installation](#installation)
+   * [Update](#update)
 2. [Configuration](#configuration)
    * [Login as Admin](#login-as-admin)
    * [Boards](#boards)
