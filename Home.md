@@ -29,6 +29,21 @@ git clone https://github.com/Cognifide/cogboard.git
 
 #### Running Cogboard on different port see [Changing default port](#Changing-Default-Port) wiki section.
 
+## Update
+**Note:** Only latest version is supported by updates.
+
+1. Pull newest version of Cogboard from `master` branch.
+
+```
+git pull
+```
+
+2. Rebuild application
+
+```
+./gradlew
+```
+
 ***
 
 # Configuration
