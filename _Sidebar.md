@@ -1,6 +1,7 @@
 1. [Getting started](#getting-started)
    * [Installation](#installation)
 2. [Configuration](#configuration)
+   * [Login as Admin](#login-as-admin)
    * [Boards](#boards)
    * [Endpoints](#endpoints)
    * [Credentials](#credentials)
