@@ -34,9 +34,9 @@ git clone https://github.com/Cognifide/cogboard.git
 # Configuration
 
 ## Login as Admin
-Use login button (left top corner) and provide credentials.
-Default credentials are: username `admin` | password `admin`.
-**Important:** In order to change default password edit file: `/mnt/admins.json`
+Use login button (left top corner) and provide credentials.  
+Default credentials are: username `admin` | password `admin`.  
+**Important:** In order to change default password edit file: `/mnt/admins.json`.  
 UI for changing password and manage users is coming soon.
 
 ## Boards 
