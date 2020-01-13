@@ -380,6 +380,7 @@ const widgetTypes = {
 * (optional) `dialogFields` - dialog fields used for widget configuration
 * (optional) `showUpdateTime` - display time of a last widget data update
 * (optional) `validationConstraints` - constraints for dialog fields that prevent inputting incorrect data
+* optional custom properties
 
 #### Create custom dialog fields (optional)
 
@@ -409,7 +410,7 @@ If your widget needs specific data to function correctly, you can create custom 
     * `label` - label shown in widget configuration dialog
     * `validator` - function which validates inputted data
     * (optional) `initialValue` - default value for a dialog field
-    * other unmentioned optional properties like `min`, `max` etc.
+    * optional custom properties
 
 ### Backend (optional)
 When widget just displays fields given in configuration then backend part is not required.
