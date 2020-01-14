@@ -540,7 +540,7 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
 
 #### Changing default port
 
-1. Edit `cogboard-compose.yml` from the downloaded archive (or repository)
+1. Edit `cogboard-local-compose.yml`
 
 2. In the `frontend` service change default `port` from `80:80` to `yourNewPort:80` for example `8081:80`
 
