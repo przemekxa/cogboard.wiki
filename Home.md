@@ -6,6 +6,16 @@
 2. Install docker:
     * Windows / Mac use: [Docker desktop](https://www.docker.com/products/docker-desktop)
     * Linux use: [Docker](https://www.docker.com/)
+    
+Additional steps for Windows:
+
+- Make sure that `Hyper-V` is enabled  
+![windows enable hyper v](./docker-windows-hyperv.png)
+- Log-in to `Docker Desktop` in Windows tray
+- Check `Expose daemon on...` property  
+![docker expose daemon](./docker-windows-config.png)
+- Share drive where cogboard was cloned  
+![docker share drive](./docker-windows-config2.png)
 
 3. Initialize docker with command below:
 
