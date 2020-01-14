@@ -524,6 +524,11 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
   * `endpoints.json` - in this file setup of endpoints is held
 * In order to backup files copy files from `mnt` folder somewhere safe.
 
+***
+
+# Restore
+Copy config files mentioned in Backup section to `mnt` folder of new instance of Cogboard.
+
 #### All files in `mnt` folder will be persistent even after new docker container was created.
 
 ***
