@@ -7,7 +7,7 @@
     * Windows / Mac use: [Docker desktop](https://www.docker.com/products/docker-desktop)
     * Linux use: [Docker](https://www.docker.com/)
     
-Additional steps for Windows:
+**Additional steps for Windows:**
 
 - Make sure that `Hyper-V` is enabled  
 ![windows enable hyper v](./docker-windows-hyperv.png)
