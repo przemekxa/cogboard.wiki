@@ -1,7 +1,7 @@
 # Getting started
 
 ## Installation
-1. Make sure that some Java JDK is installed (tested on [AdoptOpenJDK](https://adoptopenjdk.net/) 8)
+1. Make sure that some Java JDK is installed (tested on [AdoptOpenJDK](https://adoptopenjdk.net/) **8**)
 
 2. Install docker:
     * Windows / Mac use: [Docker desktop](https://www.docker.com/products/docker-desktop)
