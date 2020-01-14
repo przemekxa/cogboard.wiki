@@ -64,7 +64,6 @@ Configuration persistence is achieved with [Docker Volume](https://docs.docker.c
 Copy config files mentioned in Backup section to `mnt` folder of new instance of Cogboard.
 
 ***
-***
 
 # Configuration
 
