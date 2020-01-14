@@ -242,6 +242,19 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
   }
 ```
 
+## Person Draw
+
+#### Description:
+
+Widget cycle through defined text items in scheduled time intervals. Admin user can force item picking with refresh button.
+
+#### Configuration:
+
+- `Randomize` - By default widget cycle throw items in LIFO order, if this is enabled items are selected randomly
+- `Daily` - If enabled next value will be selected in next day - minute after midnight
+- `Interval` - Interval between cycling items in minutes
+- `Entries` - List of values to be showed
+
 ## Service Check
 
 #### Configuration:
@@ -326,21 +339,6 @@ Widget displays current time and date of the specific timezone
 - `Display date` - check if date should be displayed
 - `Display time` - check if time should be displayed
 - `Text Size` - choose size of date and time
-
-## Person Draw
-
-#### Description:
-
-Widget cycle through defined text items in scheduled time intervals. Admin user can force item picking with refresh button.
-
-#### Configuration:
-
-- `Randomize` - By default widget cycle throw items in LIFO order, if this is enabled items are selected randomly
-- `Daily` - If enabled next value will be selected in next day - minute after midnigth
-- `Interval` - Interval between cycling items in minutes
-- `Entries` - List of values to be showed
-
-***
 
 # Development
 
