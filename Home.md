@@ -17,13 +17,7 @@
 - Share drive where cogboard was cloned  
 ![docker share drive](./docker-windows-config2.png)
 
-3. Initialize docker with command below:
-
-```
-docker swarm init
-```
-
-4. Clone Cogboard repository 
+3. Clone Cogboard repository 
 
 ```
 git clone https://github.com/Cognifide/cogboard.git
