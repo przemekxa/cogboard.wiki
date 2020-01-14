@@ -48,6 +48,24 @@ git pull
 ./gradlew
 ```
 
+## Backup
+Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
+* Config files are stored under `<project_root>/mnt/` folder.  
+* `mnt` folder contains:  
+  * `admins.json` - in this file setup of administrators is held
+  * `config.json` - in this file setup of boards and widgets is held
+  * `credentials.json` - in this file setup credentials is held
+  * `endpoints.json` - in this file setup of endpoints is held
+* In order to backup files copy files from `mnt` folder somewhere safe.
+
+**Note:** Files from `mnt/content` folder are not required for backup.
+
+***
+
+## Restore
+Copy config files mentioned in Backup section to `mnt` folder of new instance of Cogboard.
+
+
 ***
 
 # Configuration
@@ -511,25 +529,6 @@ To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
 ## Concurrent Configuration Issue
 **Important:** There is no mechanism to merge configuration when two admins are making changes to boards and widgets.
 In order to prevent data lost only one admin should work at one time. When second admin want to make changes he need to make sure that previous one saved his changes. He should then refresh Cogboard before making his changes.
-
-***
-
-# Backup
-Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
-* Config files are stored under `<project_root>/mnt/` folder.  
-* `mnt` folder contains:  
-  * `admins.json` - in this file setup of administrators is held
-  * `config.json` - in this file setup of boards and widgets is held
-  * `credentials.json` - in this file setup credentials is held
-  * `endpoints.json` - in this file setup of endpoints is held
-* In order to backup files copy files from `mnt` folder somewhere safe.
-
-**Note:** Files from `mnt/content` folder are not required for backup.
-
-***
-
-# Restore
-Copy config files mentioned in Backup section to `mnt` folder of new instance of Cogboard.
 
 ***
 
