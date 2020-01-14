@@ -19,6 +19,7 @@
    * [Text](#Text)
    * [White space](#White-space)
    * [World Clock](#World-Clock)
+   * [Person Draw](#Person-Draw) 
 4. [Development](#development)
    * [Widget Frontend](#frontend)
    * [Widget Backend](#backend-optional)
