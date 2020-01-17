@@ -296,7 +296,7 @@ Widget displays:
 
 #### Configuration:
 
-* `SonarQube Version` - 7.x or 5.x supported
+* `SonarQube Version` - 7.x, 6.x or 5.x supported
 * `Endpoint` - choose Jenkins endpoint*
 * `Schedule Period` - time interval between executions | recommended: `300` (5min)
 * `Key` - project key | example: `com.cognifide.zg:com.cognifide.zg:stable`
@@ -322,7 +322,7 @@ Widget displays:
   }
 ```
 
-###### Tested on SonarQube v.5.6.6
+###### Tested on SonarQube v.5.6.6 and SonarQube v.6.7.3
 
 ## Text
 
