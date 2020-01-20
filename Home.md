@@ -257,6 +257,8 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
   }
 ```
 
+Tested on Jenkins v.2.46.3
+
 ## Person Draw
 
 #### Description:
