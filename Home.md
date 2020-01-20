@@ -225,12 +225,6 @@ Possible values for `widgetStatus` key are:
 
 No additional configuration needed
 
-## Example
-
-#### Configuration:
-
-* `Schedule Period` - time interval between executions | recommended: `300` (5min)
-
 ## Iframe Embed
 
 #### Configuration:
