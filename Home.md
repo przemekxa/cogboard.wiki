@@ -322,7 +322,7 @@ Widget displays:
   }
 ```
 
-###### Tested on SonarQube v.5.6.6, SonarQube v.6.7.3 and SonarQube v.7.9.1
+###### Tested on SonarQube v.5.6.6 | v.6.7.3 | v.7.9.1
 
 ## Text
 
