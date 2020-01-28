@@ -195,10 +195,10 @@ Widget displays one of three status icons:
 
 User can toggle widget state by clicking its area.
 
-State can also be updated by sending a POST request to content update endpoint: `http://<board_host>/api/widget/contentUpdate` for example using `curl` command:
+State can also be updated by sending a POST request to content update endpoint: `http://<board_host>/api/widget/contentUpdate` for example using `curl` command in the CLI (first ensure that curl is installed on the machine):
 
 ```
-curl -d '{"id": "widget17","content": {"widgetStatus": "CHECKBOX_OK"}}' -H "Content-Type: application/json" -X POST http://<board_host>/api/widget/contentUpdate`
+curl -d '{"id": "widget17","content": {"widgetStatus": "CHECKBOX_OK"}}' -H "Content-Type: application/json" -X POST http://<board_host>/api/widget/contentUpdate
 ```
 
 The JSON body of the request should follow the example structure:
