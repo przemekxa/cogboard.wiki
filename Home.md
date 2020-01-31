@@ -476,6 +476,13 @@ Also you must update `com.cognifide.cogboard.widget.WidgetIndex` and register yo
 ### Debugging
 
 #### Normal debugging
+Uncomment ports in `cogboard-local-compose.yml`
+```yml
+     ports:
+       - "18092:18092"
+```
+
+
 Uncomment line in `Dockerfile`
 ```dockerfile
 RUN sed -i 's/# JVM_DEBUG=/JVM_DEBUG=/g' /usr/local/knotx/bin/knotx
