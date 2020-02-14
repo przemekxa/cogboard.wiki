@@ -534,7 +534,7 @@ In order to prevent data lost only one admin should work at one time. When the s
  
 # Tips & Tricks
 
-#### Changing default port
+### Changing default port
 
 1. Edit `cogboard-local-compose.yml`
 
@@ -542,7 +542,7 @@ In order to prevent data lost only one admin should work at one time. When the s
 
 3. Redeploy Cogboard
 
-#### Error while deploying Cogboard container
+### Error while deploying Cogboard container
 
 If You see similar error while deploying Cogboard:
 
@@ -553,7 +553,7 @@ If you recently changed your system password.
 
 ###### Try to restart Docker Desktop so it will ask You for system credentials to access local filesystem.
 
-#### Using a proxy to bypass the firewall
+### Using a proxy to bypass the firewall
 
 In order to bypass the firewall while installing CogBoard try this instruction:
 [Support for proxy configuration might be needed](https://github.com/Cognifide/cogboard/issues/250)
