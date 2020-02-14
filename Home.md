@@ -34,9 +34,9 @@ git clone https://github.com/Cognifide/cogboard.git
 #### Running Cogboard on different port see [Changing default port](#Changing-Default-Port) wiki section.
 
 ## Update
-**Note:** Only latest version is supported by updates.
+**Note:** Only the latest version is supported by updates.
 
-1. Pull newest version of Cogboard from `master` branch.
+1. Pull the newest version of Cogboard from `master` branch.
 
 ```
 git pull
@@ -105,7 +105,7 @@ Auto Switch menu on the upper right corner.
 
 2. Click 'ADD ENDPOINT'
 
-3. Enter your your endpoint data
+3. Enter your endpoint data
 
 ## Credentials
 
@@ -113,13 +113,13 @@ Auto Switch menu on the upper right corner.
 
 2. Switch tab to 'CREDENTIALS' and click 'ADD CREDENTIAL'
 
-3. Enter your your new credentials data
+3. Enter your new credentials data
 
 ***
 
 # Widgets
 
-All widgets have `General` tab and some of them have separate tab
+All widgets have `General` tab and some of them have a separate tab
 with settings specific to the widget
 
 ## AEM Bundle Info
@@ -131,7 +131,7 @@ with settings specific to the widget
 - `Error threshold for 'resolved' bundles` - how many bundles with status `resolved` are needed to throw an error instead of warning
 - `Error threshold for 'installed' bundles` - how many bundles with status `installed` are needed to throw an error instead of warning
 - `Excluded bundles` - list of bundles to be ignored when calculating widget status; can be either display name or symbolic name.
-    Excluded bundles will be put in a separate section, with option to view them all (including statuses).
+    Excluded bundles will be put in a separate section, with an option to view them all (including statuses).
 
 ###### Tested on AEM 6.5 & 6.4, should work on all modern/recent-ish versions
 
@@ -156,7 +156,7 @@ with settings specific to the widget
 - `Schedule Period` - time interval between executions >> recommended: `300` (5min)
 - `ID` - choose deployment which you would like to show
 
-#### Where to find `ID` ?
+#### Where to find `ID`?
 
 1. Go to `<bamboo_host>/deploy/viewAllDeploymentProjects.action`
 2. Click on deployment from list
@@ -174,7 +174,7 @@ with settings specific to the widget
 - `Schedule Period` - time interval between executions >> recommended: `300` (5min)
 - `ID` - choose plan you would like to show
 
-#### Where to find `ID` ?
+#### Where to find `ID`?
 
 1. Go to `<bamboo_host>/allPlans.action`
 2. Click on plan from list
@@ -189,11 +189,11 @@ with settings specific to the widget
 
 Widget displays one of three status icons:
 
-- success (green check mark)
+- success (green checkmark)
 - failure (red cancel icon)
 - indeterminate (indeterminate checkbox icon)
 
-User can toggle widget state by clicking its area.
+Users can toggle widget state by clicking its area.
 
 State can also be updated by sending a POST request to content update endpoint: `http://<board_host>/api/widget/contentUpdate` for example using `curl` command in the CLI (first ensure that curl is installed on the machine):
 
@@ -212,7 +212,7 @@ The JSON body of the request should follow the example structure:
 }
 ```
 
-`id` is the widget ID in board configuration file.
+`id` is the widget ID in the board configuration file.
 
 Possible values for `widgetStatus` key are:
 
@@ -229,7 +229,7 @@ No additional configuration needed
 
 #### Configuration:
 
-* `URL` - url of a page that will be embedded as an iframe in a widget  
+* `URL` - URL of a page that will be embedded as an iframe in a widget  
 example: `https://www.youtube.com/embed/uBP9K2QJSSs`
 
 ## Jenkins Job
@@ -257,7 +257,7 @@ Tested on Jenkins v.2.46.3
 
 #### Description:
 
-Widget cycle through defined text items in scheduled time intervals. Admin user can force item picking with refresh button.
+Widget cycle through defined text items in scheduled time intervals. Admin user can force item picking with a refresh button.
 
 #### Configuration:
 
@@ -281,12 +281,12 @@ Widget cycle through defined text items in scheduled time intervals. Admin user 
 
 Widget displays:
 
-- Expected status code. If response status code is different it shows: ex. "200 EXPECTED, GOT 404"
+- Expected status code. If the response status code is different it shows ex. "200 EXPECTED, GOT 404"
 - Response status:
   - `MATCH` - response includes expected response fragment
-  - `NOT MATCH` - response not includes expected reponse fragment
+  - `NOT MATCH` - response not includes expected response fragment
   - `OK` - when expected response body remains empty
-- Response body message - in a popover after hover a mouse over reponse status
+- Response body message - in a popover after hovering a mouse over response status
 
 ## SonarQube
 
@@ -298,7 +298,7 @@ Widget displays:
 * `Key` - project key | example: `com.cognifide.zg:com.cognifide.zg:stable`
 * `Metrics` - choose metrics which you would like to show
 
-#### Where to find `Key` and `Index` ?
+#### Where to find `Key` and `Index`?
 
 1. Go to `<sonarqube_host>/dashboard/index`
 2. Click on project from list
@@ -330,11 +330,11 @@ Widget displays:
 
 #### Description:
 
-Creates a blank space between widgets.
+It creates a blank space between widgets.
 
 #### Configuration:
 
-No additional configuration needed. This widget is invisible when user logged out.
+No additional configuration needed. This widget is invisible when the user logged out.
 
 ## World Clock
 
@@ -360,9 +360,9 @@ Widget displays current time and date of the specific timezone
 #### Add new widget file
 
 All available widgets are listed in `cogboard-webapp/src/components/widgets/types`.
-Create new file or copy any existing widget.
+Create a new file or copy any existing widget.
 Remember to keep filename convention - WidgetNameWidget.js.
-Widget is a React functional component which consume props from the backend server.
+Widget is a React functional component which consumes props from the backend server.
 
 **The very basic structure of the widget component looks as follows:**
 
@@ -384,7 +384,7 @@ export default DefaultWidget;
 
 #### Update `index`
 
-Also you must update `cogboard-webapp/src/components/widgets/index.js` and register your new widget.
+Also, you must update `cogboard-webapp/src/components/widgets/index.js` and register your new widget.
 
 **Example:**
 
@@ -410,7 +410,7 @@ const widgetTypes = {
 
 #### Create custom dialog fields (optional)
 
-If your widget needs specific data to function correctly, you can create custom dialog fields using which user can input necessary information.
+If your widget needs specific data to function correctly, you can create custom dialog fields using which users can input necessary information.
 
 1. Create custom dialog field component in `cogboard-webapp/src/components/widgets/dialogFields`
 
@@ -439,7 +439,7 @@ If your widget needs specific data to function correctly, you can create custom 
     * optional custom properties
 
 ### Backend (optional)
-When widget just displays fields given in configuration then backend part is not required.
+When widget just displays fields given in configuration then the backend part is not required.
 
 #### Add new Widget Class
 
@@ -503,7 +503,7 @@ RUN sed -i 's/suspend=n/suspend=y/g' /usr/local/knotx/bin/knotx
 
 #### CLI
 
-There are couple of options. First one is using gradle:
+There are a couple of options. First one is using Gradle:
 
 `./gradlew functionalTests` - will launch all specs with local environment configuration.
 
@@ -528,7 +528,7 @@ To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
 
 ## Concurrent Configuration Issue
 **Important:** There is no mechanism to merge configuration when two admins are making changes to boards and widgets.
-In order to prevent data lost only one admin should work at one time. When second admin want to make changes he need to make sure that previous one saved his changes. He should then refresh Cogboard before making his changes.
+In order to prevent data lost only one admin should work at one time. When the second admin wants to make changes he needs to make sure that the previous one saved his changes. He should then refresh Cogboard before making his changes.
 
 ***
 
@@ -565,3 +565,8 @@ Failed to deploy 'cogboard Image id: cogboard/cogboard-app': com.github.dockerja
 If you recently changed your system password.
 
 ###### Try to restart Docker Desktop so it will ask You for system credentials to access local filesystem.
+
+#### Using a proxy to bypass the firewall
+
+In order to bypass the firewall while installing CogBoard try this instruction:
+[Support for proxy configuration might be needed](https://github.com/Cognifide/cogboard/issues/250)
