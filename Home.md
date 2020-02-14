@@ -531,21 +531,8 @@ To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
 In order to prevent data lost only one admin should work at one time. When the second admin wants to make changes he needs to make sure that the previous one saved his changes. He should then refresh Cogboard before making his changes.
 
 ***
-
-# Additional Info
-
-## Stack
- * Platform: [Docker](https://www.docker.com/) and [Knot.x](http://knotx.io/)
- * Backend language: [Kotlin](https://kotlinlang.org/)
- * Layout: [CSS Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
- * Webapp: [React JS](https://reactjs.org/)
- * Webapp UI: [Material UI](https://material-ui.com/)
- * Webapp model: [Redux](https://redux.js.org/)
- * Automated tests Frontend: [Cypress](https://www.cypress.io/) 
- * Automated tests Mocks: [WireMock](http://wiremock.org/)
- * Build with: [Gradle](https://gradle.org/)
  
-## Tips & Tricks
+# Tips & Tricks
 
 #### Changing default port
 
@@ -570,3 +557,16 @@ If you recently changed your system password.
 
 In order to bypass the firewall while installing CogBoard try this instruction:
 [Support for proxy configuration might be needed](https://github.com/Cognifide/cogboard/issues/250)
+
+***
+
+# Stack
+ * Platform: [Docker](https://www.docker.com/) and [Knot.x](http://knotx.io/)
+ * Backend language: [Kotlin](https://kotlinlang.org/)
+ * Layout: [CSS Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
+ * Webapp: [React JS](https://reactjs.org/)
+ * Webapp UI: [Material UI](https://material-ui.com/)
+ * Webapp model: [Redux](https://redux.js.org/)
+ * Automated tests Frontend: [Cypress](https://www.cypress.io/) 
+ * Automated tests Mocks: [WireMock](http://wiremock.org/)
+ * Build with: [Gradle](https://gradle.org/)
