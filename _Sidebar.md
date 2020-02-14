@@ -34,3 +34,4 @@
    * [Tips & Tricks](#tips--tricks)
        * [Port change](#changing-default-port)
        * [Known Errors](#error-while-deploying-cogboard-container)
+       * [Using Proxy to bypass Firewall](#using-a-proxy-to-bypass-the-firewall)
