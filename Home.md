@@ -211,15 +211,9 @@ The JSON body of the request should follow the example structure:
   }
 }
 ```
-
-`id` is the widget ID in the board configuration file.
-
-Possible values for `widgetStatus` key are:
-
-- CHECKBOX_OK
-- CHECKBOX_FAIL
-- CHECKBOX_UNKNOWN
-
+**where:**
+* `id` - the widget ID that can be copied from widget edit dialog.
+* `widgetStatus` - widget status to be set, possible vaues are: `CHECKBOX_OK`, `CHECKBOX_FAIL`, `CHECKBOX_UNKNOWN`
 
 #### Configuration:
 
