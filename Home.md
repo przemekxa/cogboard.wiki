@@ -213,6 +213,7 @@ The JSON body of the request should follow the example structure:
 ```
 **where:**
 * `id` - the widget ID that can be copied from widget edit dialog.
+![copy widget id](./copy-widget-id.png)
 * `widgetStatus` - widget status to be set, possible vaues are: `CHECKBOX_OK`, `CHECKBOX_FAIL`, `CHECKBOX_UNKNOWN`
 
 #### Configuration:
