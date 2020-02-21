@@ -1,5 +1,6 @@
 1. [Getting started](#getting-started)
    * [Installation](#installation)
+   * [Dev Instalation](#dev-installation)
    * [Update](#update)
    * [Backup](#backup)
    * [Restore](#restore)
