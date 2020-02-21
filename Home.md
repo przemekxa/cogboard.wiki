@@ -61,17 +61,12 @@ git clone https://github.com/Cognifide/cogboard.git
 ## Update
 **Note:** Only the latest version is supported by updates.
 
-1. Pull the newest version of Cogboard from `master` branch.
+1. Uninstall old version
+```
+docker stack rm cogboard
+```
 
-```
-git pull
-```
-
-2. Rebuild application
-
-```
-./gradlew
-```
+2. Follow installation [guide](#installation).
 
 ## Backup
 Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
