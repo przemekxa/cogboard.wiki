@@ -20,31 +20,27 @@
 - Share drive where cogboard was cloned  
 ![docker share drive](./docker-windows-config2.png)
 
-#### Normal Installation
+#### Installation
+**Note:** For development installation go [here](#developer-installation).
 
-1. Download `cogboard.zip` from latest [release artifacts](https://github.com/Cognifide/cogboard/releases).
+1. Download `cogboard.zip` from latest [release](https://github.com/Cognifide/cogboard/releases).
 
 2. Extract `cogboard.zip`
 
-3. Execute below commands inside the extracted archive:
-
-Init stack - optional command - use when this is the first time use of docker on a machine.
+3. **Optional** execute the command below if this is the first time use of docker on a machine.
 ```
 docker stack init
 ```
 
-Deploy CogBoard Stack
+4. Deploy CogBoard Stack
 ```
 docker stack deploy -c cogboard-compose.yml cogboard
 ```
 
-To uninstall stack use
-```
-docker stack rm cogboard
-```
+To uninstall stack use: `docker stack rm cogboard` command.
 
-#### Development Installation
-Use this approach when developing new features to CogBoard.
+#### Developer Installation
+Use this approach when developing new features for CogBoard.
 
 1. Clone Cogboard repository 
 
