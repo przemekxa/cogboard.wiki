@@ -1,8 +1,6 @@
 # Getting started
 
-## Installation
-
-#### Prerequisites
+## Prerequisites
 
 1. Make sure that some Java JDK is installed (tested on [AdoptOpenJDK](https://adoptopenjdk.net/) **8**)
 
@@ -20,7 +18,7 @@
 - Share drive where cogboard was cloned  
 ![docker share drive](./docker-windows-config2.png)
 
-#### Installation
+## Installation
 **Note:** For development installation go [here](#developer-installation).
 
 1. Download `cogboard.zip` from latest [release](https://github.com/Cognifide/cogboard/releases).
@@ -39,7 +37,7 @@ docker stack deploy -c cogboard-compose.yml cogboard
 
 To uninstall stack use: `docker stack rm cogboard` command.
 
-#### Developer Installation
+## Developer Installation
 Use this approach when developing new features for CogBoard.
 
 1. Clone Cogboard repository 
