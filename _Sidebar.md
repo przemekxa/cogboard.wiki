@@ -1,7 +1,7 @@
 1. [Getting started](#getting-started)
    * [Prerequisites](#prerequisites)
    * [Instalation](#installation)
-   * [Development](#installation)
+   * [Developer Installation](#developer-installation)
    * [Update](#update)
    * [Backup](#backup)
    * [Restore](#restore)
