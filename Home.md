@@ -25,7 +25,7 @@
 
 2. Extract `cogboard.zip`
 
-3. **Optional** execute the command below if this is the first time use of docker on a machine.
+3. **Optional:** Execute the command below if this is the first time use of docker on a machine.
 ```
 docker stack init
 ```
