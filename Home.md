@@ -52,6 +52,8 @@ git clone https://github.com/Cognifide/cogboard.git
 ./gradlew
 ```
 
+### After successful installation CogBoard should be up and running on [localhost](http://localhost)
+
 #### For debugging see [Debugging](#Debugging) wiki section.
 
 #### Running Cogboard on different port see [Changing default port](#Changing-Default-Port) wiki section.
