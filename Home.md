@@ -63,7 +63,8 @@ git clone https://github.com/Cognifide/cogboard.git
 
 1. Uninstall old version
 ```
-docker stack rm cogboard
+docker stack rm cogboard-local
+
 ```
 
 2. Follow installation [guide](#installation).
