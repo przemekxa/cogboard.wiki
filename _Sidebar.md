@@ -18,6 +18,7 @@
    * [Checkbox](#Checkbox)
    * [Iframe Embed](#IFrame-Embed)
    * [Jenkins Job](#Jenkins-Job)
+   * [Jira Buckets](#Jira-Buckets)
    * [Person Draw](#Person-Draw) 
    * [Service Check](#Service-Check)
    * [SonarQube](#SonarQube)
