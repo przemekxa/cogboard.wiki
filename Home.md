@@ -272,6 +272,31 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
 
 Tested on Jenkins v.2.46.3
 
+## Jira Buckets
+
+#### Description:
+
+Widget displays the amount of Jira issues in user defined buckets.
+Buckets of issues can be added, deleted and edited.
+
+#### Configuration:
+
+* `Endpoint` - choose Jira endpoint
+* `Schedule Period` - time interval between executions | recommended: `300` (5min)
+* `Maximum number of issues` - limit of the issues pulled from Jira in every bucket
+* `Bucket Name` - name of the user defined bucket
+* `JQL Query` - user defined query that matches the ticket requirements*
+
+*JQL - Jira Query Language [documentation](https://confluence.atlassian.com/jirasoftwareserver/advanced-searching-939938733.html)
+
+You can also use build-in jira search:
+
+![jira search](./jira-search.png)
+
+and copy the jql query parameter value from URL
+
+![jql query](./jql-query.png)
+
 ## Person Draw
 
 #### Description:
