@@ -137,7 +137,9 @@ Auto Switch menu on the upper right corner.
 
 2. Switch tab to 'CREDENTIALS' and click 'ADD CREDENTIAL'
 
-3. Enter your new credentials data
+3. Enter your new credentials data. There are two options - login with password (BASIC AUTH tab) or with a token (API TOKEN tab) where token has priority.
+
+4. Login with a token works with Jenkins service.
 
 ***
 
