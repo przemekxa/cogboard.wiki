@@ -76,7 +76,7 @@ or
 Configuration persistence is achieved with [Docker Volume](https://docs.docker.com/storage/volumes/) feature.  
 * Config files are stored under `<project_root>/mnt/` folder.  
 * `mnt` folder contains:  
-  * `admins.json` - in this file setup of administrators is held
+  * `admin.json` - in this file setup of administrator is held
   * `config.json` - in this file setup of boards and widgets is held
   * `credentials.json` - in this file setup credentials is held
   * `endpoints.json` - in this file setup of endpoints is held
@@ -94,8 +94,7 @@ Copy config files mentioned in Backup section to `mnt` folder of new instance of
 ## Login as Admin
 Use login button (left top corner) and provide credentials.  
 Default credentials are: username `admin` | password `admin`.  
-**Important:** In order to change default password edit file: `/mnt/admins.json`.  
-UI for changing password and manage users is coming soon.
+**Important:** In order to change default password you should go to `Settings`->`User Control`.
 
 ## Boards 
 
