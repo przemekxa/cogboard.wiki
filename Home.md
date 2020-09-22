@@ -11,7 +11,7 @@
 **Additional steps for Windows:**
 
 - Make sure that `Hyper-V` is enabled  
-![windows enable hyper v](./docker-windows-hyperv.png)
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-hyperv.png|alt=windows enable hyper v]]
 - Log-in to `Docker Desktop` in Windows tray
 - Check `Expose daemon on...` property  
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-config_1.png|alt=docker expose daemon]]
