@@ -14,9 +14,11 @@
 ![windows enable hyper v](./docker-windows-hyperv.png)
 - Log-in to `Docker Desktop` in Windows tray
 - Check `Expose daemon on...` property  
-![docker expose daemon](./docker-windows-config.png)
+![docker expose daemon](./docker-windows-config_1.png)
 - Share drive where cogboard was cloned  
-![docker share drive](./docker-windows-config2.png)
+![docker share drive](./docker-windows-config_2.png)
+- Disable `Cloud Experience`  
+![docker share drive](./docker-windows-config_3.png)
 
 ## Installation
 **Note:** For development installation go [here](#developer-installation).
