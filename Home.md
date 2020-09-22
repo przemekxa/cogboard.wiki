@@ -18,7 +18,7 @@
 - Share drive where cogboard was cloned  
 ![docker share drive](./docker-windows-config_2.png)
 - Disable `Cloud Experience`  
-![docker share drive](./docker-windows-config_3.png)
+![docker disable cloud experience](./docker-windows-config_3.png)
 
 ## Installation
 **Note:** For development installation go [here](#developer-installation).
