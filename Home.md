@@ -14,11 +14,11 @@
 ![windows enable hyper v](./docker-windows-hyperv.png)
 - Log-in to `Docker Desktop` in Windows tray
 - Check `Expose daemon on...` property  
-![docker expose daemon](./docker-windows-config_1.png)
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-config_1.png|alt=docker expose daemon]]
 - Share drive where cogboard was cloned  
-![docker share drive](./docker-windows-config_2.png)
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-config_2.png|alt=docker expose daemon]]
 - Disable `Cloud Experience`  
-![docker disable cloud experience](./docker-windows-config_3.png)
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-config_3.png|alt=docker disable cloud experience]]
 
 ## Installation
 **Note:** For development installation go [here](#developer-installation).
