@@ -373,6 +373,19 @@ Widget displays:
 - `Text` - any text (multiple lines allowed)
 - `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
 - `Vertical Text` - rotate text by 90 degrees >> default: `false`
+
+## ToDo List 
+
+#### Description:
+
+Widget displays list of items specified be user.
+Items can be added, deleted and edited.
+You can check the done items.
+
+#### Configuration:
+
+* `Item Title` - choose Jira endpoint
+
 ## White Space
 
 #### Description:
