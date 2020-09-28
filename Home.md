@@ -384,7 +384,7 @@ You can check the done items.
 
 #### Configuration:
 
-* `Item Title` - choose Jira endpoint
+* `Item Title` - any text (multiple lines allowed)
 
 ## White Space
 
