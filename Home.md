@@ -151,6 +151,8 @@ with settings specific to the widget
 
 ## AEM Bundle Info
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/AEMBundle/AemBundle.png|alt=Aemn Bundle Widget]]
+
 #### Configuration:
 
 - `Endpoint` - choose AEM endpoint
@@ -160,9 +162,13 @@ with settings specific to the widget
 - `Excluded bundles` - list of bundles to be ignored when calculating widget status; can be either display name or symbolic name.
     Excluded bundles will be put in a separate section, with an option to view them all (including statuses).
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/AEMBundle/AEMBundleDialog.png|alt=Aemn Bundle Dialog]]
+
 ###### Tested on AEM 6.5 & 6.4, should work on all modern/recent-ish versions
 
 ## AEM Healthcheck
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/AEMHealthcheck/AEMHealth.png|alt=AEM Healthcheck Widget]]
 
 #### Configuration:
 
@@ -173,9 +179,13 @@ with settings specific to the widget
 `*` There are other health checks available in AEM. If other checks are desirable they can be added easily by contributing to:
 `cogboard-webapp/src/constants/index.js#AEM_HEALTH_CHECKS` constant.
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/AEMHealthcheck/AEMHealthCheckDialog.png|alt=AEM Healthcheck Dialog]]
+
 ###### Tested on AEM v.6.5
 
 ## Bamboo Deployment
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Bamboo/BambooDeploy.png|alt=Bamboo Deploy Widget]]
 
 #### Configuration:
 
@@ -191,9 +201,13 @@ with settings specific to the widget
 
    - In URL you will find `ID` number >> <bamboo_host>/deploy/viewEnvironment.action?id=1234567
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Bamboo/BambooDeployDialog.png|alt=Bamboo Deploy Dialog]]
+
 ###### Tested on Bamboo v.6.1.1
 
 ## Bamboo Plan
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Bamboo/BambooPlan.png|alt=Bamboo Plan Widget]]
 
 #### Configuration:
 
@@ -208,9 +222,13 @@ with settings specific to the widget
 3. Project page opens:
    - In URL you will find `ID` number >> <bamboo_host>/browse/CSOI-SDFAPTAS
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Bamboo/BambooPlanDialog.png|alt=Bamboo Plan Dialog]]
+
 ###### Tested on Bamboo v.6.1.1
 
 ## Checkbox
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Checkbox/Checkbox.png|alt=Checkbox Widget]]
 
 #### Description:
 
@@ -249,12 +267,18 @@ No additional configuration needed
 
 ## Iframe Embed
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Iframe/Iframe.png|alt=Iframe Widget]]
+
 #### Configuration:
 
 * `URL` - URL of a page that will be embedded as an iframe in a widget  
 example: `https://www.youtube.com/embed/uBP9K2QJSSs`
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Iframe/IframeDialog.png|alt=Iframe Dialog]]
+
 ## Jenkins Job
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Jenkins/Jenkins.png|alt=Jenkins Widget]]
 
 #### Configuration:
 
@@ -273,9 +297,13 @@ example: `https://www.youtube.com/embed/uBP9K2QJSSs`
   }
 ```
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Jenkins/JenkinsDialog.png|alt=Jenkins Dialog]]
+
 Tested on Jenkins v.2.46.3
 
 ## Jira Buckets
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/JiraBuckets/JiraBuckets.png|alt=Jira Buckets Widget]]
 
 #### Description:
 
@@ -292,6 +320,8 @@ Buckets of issues can be added, deleted and edited.
 
 *JQL - Jira Query Language [documentation](https://confluence.atlassian.com/jirasoftwareserver/advanced-searching-939938733.html)
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/JiraBuckets/JiraBucketsDiialog.png|alt=Jira Buckets Dialog]]
+
 You can also use build-in jira search:
 
 ![jira search](./jira-search.png)
@@ -301,6 +331,8 @@ and copy the jql query parameter value from URL
 ![jql query](./jql-query.png)
 
 ## Link List
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/LinkList/LinkList.png|alt=Link List Widget]]
 
 #### Description:
 
@@ -312,7 +344,11 @@ Items can be added, deleted and edited.
 * `Link Title` - any ext
 * `Link Url` - url to external website
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/LinkList/LinkListDialog.png|alt=Link List Dialog]]
+
 ## Person Draw
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/PersonDraw/PersonDraw.png|alt=Person Draw Widget]]
 
 #### Description:
 
@@ -325,7 +361,11 @@ Widget cycle through defined text items in scheduled time intervals. Admin user 
 - `Interval` - Interval between cycling items in minutes
 - `Entries` - List of values to be showed
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/PersonDraw/PersonDrawDialog.png|alt=Person Draw Dialog]]
+
 ## Service Check
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/ServiceChecker/ServiceCheck.png|alt=Service Check Widget]]
 
 #### Configuration:
 
@@ -335,6 +375,8 @@ Widget cycle through defined text items in scheduled time intervals. Admin user 
 - `Path` - service url >> example: `/login`
 - `Response Body Fragment` - response body fragment that is expected for this service
 - `Expected Status Code` - status code that is expected for this service >> default: `200`
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/ServiceChecker/ServiceCheckDialog.png|alt=Service Check Dialog]]
 
 #### Presentation
 
@@ -348,6 +390,10 @@ Widget displays:
 - Response body message - in a popover after hovering a mouse over response status
 
 ## SonarQube
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev5.png|alt=Sonarcube v5 Widget]][[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev5Expanded.png|alt=Sonarcube v5 Expanded]]
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev7.png|alt=Sonarcube v7 Widget]]
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev7Expanded.png|alt=Sonarcube v7 Expanded]]
 
 #### Configuration:
 
@@ -377,16 +423,24 @@ Widget displays:
   }
 ```
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubeDialog.png|alt=Sonarcube Dialog]]
+
 ###### Tested on SonarQube v.5.6.6 | v.6.7.3 | v.7.9.1
 
 ## Text
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Text/Text.png|alt=Text Widget]]
 
 #### Configuration:
 - `Text` - any text (multiple lines allowed)
 - `Text Size` - text sizes from `XXS` to `XXL` >> default: `M`
 - `Vertical Text` - rotate text by 90 degrees >> default: `false`
 
-## ToDo List 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Text/TextDialog.png|alt=Text Dialog]]
+
+## ToDo List
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/ToDoList/ToDoList.png|alt=ToDo List Widget]]
 
 #### Description:
 
@@ -397,6 +451,8 @@ You can check the done items.
 #### Configuration:
 
 * `Item Title` - any text (multiple lines allowed)
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/ToDoList/ToDoListDialog.png|alt=ToDo List Dialog]]
 
 ## White Space
 
@@ -410,6 +466,8 @@ No additional configuration needed. This widget is invisible when the user logge
 
 ## World Clock
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/WorldClock/WorldClock.png|alt=World Clock Widget]]
+
 #### Description:
 
 Widget displays current time and date of the specific timezone
@@ -422,6 +480,8 @@ Widget displays current time and date of the specific timezone
 - `Display date` - check if date should be displayed
 - `Display time` - check if time should be displayed
 - `Text Size` - choose size of date and time
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/WorldClock/WorldClockDialog.png|alt=World Clock Dialog]]
 
 # Development
 
