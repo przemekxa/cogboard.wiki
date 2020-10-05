@@ -300,6 +300,18 @@ and copy the jql query parameter value from URL
 
 ![jql query](./jql-query.png)
 
+## Link List
+
+#### Description:
+
+Widget displays list of link specified be user.
+Items can be added, deleted and edited.
+
+#### Configuration:
+
+* `Link Title` - any ext
+* `Link Url` - url to external website
+
 ## Person Draw
 
 #### Description:
