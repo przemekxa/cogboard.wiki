@@ -350,7 +350,7 @@ and copy the jql query parameter value from URL
 
 #### Description:
 
-Widget displays list of link specified be user.
+Widget displays list of links specified be user.
 Items can be added, deleted and edited.
 
 #### Configuration:
