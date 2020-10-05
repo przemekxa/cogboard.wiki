@@ -157,7 +157,7 @@ General Tab Fields:
 - `Go to new line` - check if widget should be displayed in new line
 - `Disabled` - check if widget should have disabled state
 
-*isExpanded option - 
+*Expandable Content - option that allows you to display a large amount of content in the form of expandable content. Option is is not available for all widget. Take a look at screens below
 
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev5.png|alt=Sonarcube]]
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev5Expanded.png|alt=Sonarcube v5]]
