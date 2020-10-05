@@ -159,6 +159,10 @@ General Tab Fields:
 
 *isExpanded option - 
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev5.png|alt=Sonarcube]]
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev5Expanded.png|alt=Sonarcube v5]]
+
+
 ## AEM Bundle Info
 
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/AEMBundle/AemBundle.png|alt=Aemn Bundle Widget]]
