@@ -149,6 +149,16 @@ Auto Switch menu on the upper right corner.
 All widgets have `General` tab and some of them have a separate tab
 with settings specific to the widget
 
+General Tab Fields:
+- `Type` - type of widget f.e AEM Bundle, AEM Healthcheck
+- `Title` - any text
+- `Columns` - set widget width in grid
+- `Rows` - set widget height in grid
+- `Go to new line` - check if widget should be displayed in new line
+- `Disabled` - check if widget should have disabled state
+
+*isExpanded option - 
+
 ## AEM Bundle Info
 
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/AEMBundle/AemBundle.png|alt=Aemn Bundle Widget]]
@@ -391,7 +401,6 @@ Widget displays:
 
 ## SonarQube
 
-[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev5.png|alt=Sonarcube v5 Widget]][[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev5Expanded.png|alt=Sonarcube v5 Expanded]]
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev7.png|alt=Sonarcube v7 Widget]]
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubev7Expanded.png|alt=Sonarcube v7 Expanded]]
 
