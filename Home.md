@@ -98,6 +98,8 @@ Use login button (left top corner) and provide credentials.
 Default credentials are: username `admin` | password `admin`.  
 **Important:** In order to change default password you should go to `Settings`->`User Control`.
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/UserControl.png|alt=User Control]]
+
 ## Boards 
 
 ### Adding New Boards
@@ -146,7 +148,7 @@ Auto Switch menu on the upper right corner.
 
 4. Login with a token works with Jenkins service.
 
-[[https://github.com/Cognifide/cogboard/blob/master/docs/images/UserControl.png|alt=Changing Credentials]]
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/CredentailChange.png|alt=Changing Credentials]]
 
 ***
 
