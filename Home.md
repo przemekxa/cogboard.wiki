@@ -110,6 +110,8 @@ Default credentials are: username `admin` | password `admin`.
 
 4. Click 'SAVE' (bottom right corner)
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/NewBoard.png|alt=Adding New Board]]
+
 ### Deleting Boards
 
 1. Open Board menu (first icon)
@@ -132,6 +134,8 @@ Auto Switch menu on the upper right corner.
 
 3. Enter your endpoint data
 
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/NewEndpoint.png|alt=Adding New Endpoint]]
+
 ## Credentials
 
 1. Go into settings
@@ -141,6 +145,8 @@ Auto Switch menu on the upper right corner.
 3. Enter your new credentials data. There are two options - login with password (BASIC AUTH tab) or with a token (API TOKEN tab) where token has priority.
 
 4. Login with a token works with Jenkins service.
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/UserControl.png|alt=Changing Credentials]]
 
 ***
 
