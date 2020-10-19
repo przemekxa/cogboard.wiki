@@ -29,7 +29,7 @@
 
 3. **Optional:** Execute the command below if this is the first time use of docker on a machine.
 ```
-docker stack init
+docker swarm init
 ```
 
 4. Deploy CogBoard Stack
