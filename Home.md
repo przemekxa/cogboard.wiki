@@ -504,6 +504,28 @@ Widget displays current time and date of the specific timezone
 
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/WorldClock/WorldClockDialog.png|alt=World Clock Dialog]]
 
+## Zabbix
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix1.png|alt=Zabbix Widget]][[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix2.png|alt=Zabbix Widget]][[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix3.png|alt=Zabbix Widget]]
+
+#### Description:
+
+Widget is able to show information about: cpu, ram, heap, disk, logged users, uptime and number of processes.
+
+#### Configuration:
+
+- `Endpoint` - choose Zabbix endpoint
+- `Schedule Period` - time interval between executions
+- `Host` - provide host name e.g. `pre-cog-front-publisher01.dll.dlgpl.net`
+- `Metric` - choose which metric should be displayed
+
+Next two configuration fields are available only if specific metric will be selected e.g. available memory, disk space etc. This is due to the fact that in some cases the progress bar will be displayed. So we need to specify range and maximum value, which will be used to calculate the percentage value.
+
+- `Max Value` - provide max value for metric (in GB)
+- `Range` - define the range where the widget will display ok, warning or error status based on the percentage value
+
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/ZabbixDialog.png|alt=Zabbix Dialog]]
+
 # Development
 
 ## Widget development
