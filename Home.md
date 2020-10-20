@@ -368,9 +368,9 @@ Items can be added, deleted and edited.
 
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/LinkList/LinkListDialog.png|alt=Link List Dialog]]
 
-## Person Draw
+## Random Picker
 
-[[https://github.com/Cognifide/cogboard/blob/master/docs/images/PersonDraw/PersonDraw.png|alt=Person Draw Widget]]
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/RandomPicker/RandomPicker.png|alt=Random Picker Widget]]
 
 #### Description:
 
@@ -383,7 +383,7 @@ Widget cycle through defined text items in scheduled time intervals. Admin user 
 - `Interval` - Interval between cycling items in minutes
 - `Entries` - List of values to be showed
 
-[[https://github.com/Cognifide/cogboard/blob/master/docs/images/PersonDraw/PersonDrawDialog.png|alt=Person Draw Dialog]]
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/RandomPicker/RandomPickerDialog.png|alt=Random Picker Dialog]]
 
 ## Service Check
 
