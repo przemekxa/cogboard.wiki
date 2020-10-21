@@ -21,7 +21,7 @@
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-config_3.png|alt=docker disable cloud experience]]
 
 ## Installation 
-**Note:** Docker instalation will be available from version 1.0.0.
+**Note:** Docker instalation will be available from version 1.0.0.  
 **Note:** For development installation go [here](#developer-installation).
 
 1. Download `cogboard-1.0.0.zip` from latest [release](https://github.com/Cognifide/cogboard/releases).
