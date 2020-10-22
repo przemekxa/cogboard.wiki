@@ -20,7 +20,7 @@
 - Disable `Cloud Experience`  
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-config_3.png|alt=docker disable cloud experience]]
 
-WARN: We've discovered that in Docker v 19.03.13 there is a problem with disabling Cloud Experience and this change may not being saved. Always check if it'd disabled before building application!
+**WARN:** We've discovered that in Docker v 19.03.13 there is a problem with disabling Cloud Experience and this change may not been saved. Always check if it's disabled before building application!
 
 ## Installation 
 **Note:** Docker instalation will be available from version 1.0.0.  
@@ -529,7 +529,7 @@ Widget is able to show information about: cpu, ram, heap, disk, logged users, up
 
 - `Endpoint` - choose Zabbix endpoint -> endpoint URL and Public URL must have `/zabbix/api_jsonrpc.php` on the end
 - `Schedule Period` - time interval between executions
-- `Host` - provide host name, host name shouldn't be taken from group level e.g. `pre-cog-front-publisher01.dll.dlgpl.net`
+- `Host` - provide host name, host name **shouldn't** be taken from group level. Choose lowe level host name - e.g. `pre-cog-front-publisher01.dll.dlgpl.net`
 - `Metric` - choose which metric should be displayed:
     * Active users
     * Available Memory
