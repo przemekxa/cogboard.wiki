@@ -139,6 +139,15 @@ Auto Switch menu on the upper right corner.
 
 3. Enter your endpoint data
 
+Endpoint Tab Fields:
+- `Label` - any text
+- `URL` - set endpoint url
+    - url used to communication Cogboard -> some API e.g. Jenkins
+    - it may be available on the internal network only (JSON)
+- `Public URL` - set endpoint public url
+    - available everywhere e.g. it allows you to go to the Jenkins Job view when you click on link in widget (HTML)
+- `Credential` - select credential or add new one
+
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/NewEndpoint.png|alt=Adding New Endpoint]]
 
 ## Credentials
@@ -509,7 +518,8 @@ Widget displays current time and date of the specific timezone
 
 ## Zabbix
 
-[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix1.png|alt=Zabbix Widget]][[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix2.png|alt=Zabbix Widget]][[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix3.png|alt=Zabbix Widget]]
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix2.png|alt=Zabbix Widget]]  [[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix3.png|alt=Zabbix Widget]]
+[[https://github.com/Cognifide/cogboard/blob/master/docs/images/Zabbix/Zabbix1.png|alt=Zabbix Widget]]
 
 #### Description:
 
@@ -517,12 +527,20 @@ Widget is able to show information about: cpu, ram, heap, disk, logged users, up
 
 #### Configuration:
 
-- `Endpoint` - choose Zabbix endpoint
+- `Endpoint` - choose Zabbix endpoint -> endpoint URL and Public URL must have `/zabbix/api_jsonrpc.php` on the end
 - `Schedule Period` - time interval between executions
-- `Host` - provide host name e.g. `pre-cog-front-publisher01.dll.dlgpl.net`
-- `Metric` - choose which metric should be displayed
+- `Host` - provide host name, host name shouldn't be taken from group level e.g. `pre-cog-front-publisher01.dll.dlgpl.net`
+- `Metric` - choose which metric should be displayed:
+    * Active users
+    * Available Memory
+    * CPU Utilization
+    * Mem heap size
+    * Number of processes
+    * System uptime
+    * Used disk space
+    * Used swap space
 
-Next two configuration fields are available only if specific metric will be selected e.g. available memory, disk space etc. This is due to the fact that in some cases the progress bar will be displayed. So we need to specify range and maximum value, which will be used to calculate the percentage value.
+Next two configuration fields are available only if specific metric will be selected e.g. available memory, disk space etc. This is due to the fact that in some cases the progress bar will be displayed. **So we need to specify range and maximum value, which will be used to calculate the percentage value.**
 
 - `Max Value` - provide max value for metric (in GB)
 - `Range` - define the range where the widget will display ok, warning or error status based on the percentage value
