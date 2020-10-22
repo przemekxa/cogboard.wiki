@@ -529,7 +529,7 @@ Widget is able to show information about: cpu, ram, heap, disk, logged users, up
 
 - `Endpoint` - choose Zabbix endpoint -> endpoint URL and Public URL must have `/zabbix/api_jsonrpc.php` on the end
 - `Schedule Period` - time interval between executions
-- `Host` - provide host name, host name **shouldn't** be taken from group level. Choose lowe level host name - e.g. `pre-cog-front-publisher01.dll.dlgpl.net`
+- `Host` - provide host name, host name **shouldn't be taken from group level**. Choose lower level host name - e.g. `pre-cog-front-publisher01.dll.dlgpl.net`
 - `Metric` - choose which metric should be displayed:
     * Active users
     * Available Memory
