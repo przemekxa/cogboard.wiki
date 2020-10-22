@@ -158,7 +158,7 @@ Endpoint Tab Fields:
 
 3. Enter your new credentials data. There are two options - login with password (BASIC AUTH tab) or with a token (API TOKEN tab) where token has priority.
 
-4. Login with a token works with Jenkins service.
+4. Login with a token works with Jenkins and SonarQube service.
 
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/CredentailChange.png|alt=Changing Credentials]]
 
@@ -452,9 +452,11 @@ Widget displays:
     url: "http://internal.url or http://ip.address",
     publicUrl: "https://external.url",
     user: "user.name",
-    password: "pass"
+    password: "pass",
+    token: "token"
   }
 ```
+* user should fill one of two login options: `password` or `token` field
 
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/Sonarcube/SonarCubeDialog.png|alt=Sonarcube Dialog]]
 
