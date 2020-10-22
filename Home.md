@@ -19,6 +19,7 @@
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-config_2.png|alt=docker expose daemon]]
 - Disable `Cloud Experience`  
 [[https://github.com/Cognifide/cogboard/blob/master/docs/images/docker-windows-config_3.png|alt=docker disable cloud experience]]
+
 WARN: We've discovered that in Docker v 19.03.13 there is a problem with disabling Cloud Experience and this change may not being saved. Always check if it'd disabled before building application!
 
 ## Installation 
