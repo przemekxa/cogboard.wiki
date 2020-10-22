@@ -527,6 +527,7 @@ Widget is able to show information about: cpu, ram, heap, disk, logged users, up
 
 #### Configuration:
 
+It is mandatory to fill **all the fields** with proper content to have properly working widget.
 - `Endpoint` - choose Zabbix endpoint -> endpoint URL and Public URL must have `/zabbix/api_jsonrpc.php` on the end
 - `Schedule Period` - time interval between executions
 - `Host` - provide host name, host name **shouldn't be taken from group level**. Choose lower level host name - e.g. `pre-cog-front-publisher01.dll.dlgpl.net`
