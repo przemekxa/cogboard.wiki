@@ -405,6 +405,7 @@ Widget cycle through defined text items in scheduled time intervals. Admin user 
 
 - `Schedule Period` - time interval between executions >> recommended: `300` (5min)
 - `Request Method` - choose request method >> `GET | PUT | POST | DELETE`
+- `Content Type` - choose header content type >> `application/json | application/xml | multipart/form-data | text/html | text/plain`
 - `Endpoint` - choose service endpoint
 - `Path` - service url >> example: `/login`
 - `Response Body Fragment` - response body fragment that is expected for this service
