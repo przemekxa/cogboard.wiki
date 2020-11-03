@@ -37,6 +37,7 @@
    * [Concurrent Configuration](#concurrent-configuration-issue)
 6. [Tips & Tricks](#tips--tricks)
    * [Port change](#changing-default-port)
+   * [Excluding Widgets](#excluding-widgets)
    * [Known Errors](#error-while-deploying-cogboard-container)
    * [Using Proxy to bypass Firewall](#using-a-proxy-to-bypass-the-firewall)
 7. [Tech Stack](#stack)
