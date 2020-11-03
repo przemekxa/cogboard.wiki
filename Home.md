@@ -742,6 +742,10 @@ In order to prevent data lost only one admin should work at one time. When the s
 
 3. Redeploy Cogboard
 
+### Excluding Widgets
+
+Admin can exclude widgets by adding widget names into `/mnt/app-config.json` file in `excludedWidgets` array.
+
 ### Error while deploying Cogboard container
 
 If You see similar error while deploying Cogboard:
