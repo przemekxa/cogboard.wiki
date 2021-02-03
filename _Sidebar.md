@@ -33,7 +33,7 @@
    * [Widget Backend](#backend-optional)
    * [Debugging](#debugging)
    * [Functional Tests](#automated-functional-tests)
-5. [Release Process](#release-process)
+5. [Release Process](#realese-process)
 6. [Known Issues](#known-issues)
    * [Concurrent Configuration](#concurrent-configuration-issue)
 7. [Tips & Tricks](#tips--tricks)
