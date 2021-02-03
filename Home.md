@@ -724,6 +724,13 @@ To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
 `npx cypress open` in the `/functional/cypress-tests` directory
 
 ***
+
+# Realese process
+
+TBD
+
+***
+
 # Known Issues
 
 ## Concurrent Configuration Issue
