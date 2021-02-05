@@ -736,7 +736,7 @@ Note: Repository admins only
 1. Make sure that release title has this format: <version number>, example `1.0.4`
 1. Click `Publish Release` button
 1. Go to the `Actions` tab and check if release sucseeded
-1. **IMPORTANT** Turn on `master` branch protection again
+1. **IMPORTANT** Turn on `master` [branch protection again](https://github.com/wttech/cogboard/blob/master/docs/images/master-branch-protection.png)
 
 ***
 
