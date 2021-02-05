@@ -727,7 +727,16 @@ To open Cypress GUI (i.e. for test aligning or writing new scenarios) run:
 
 # Realese process
 
-TBD
+Note: Repository admins only
+
+1. Make sure that correct version is set on `master` branch (it should match the version in release draft)
+1. Turn off `master` branch protection `Setting -> Branches -> Branch protection rules`
+1. Open release draft, check if the text needs updates, look for typos - make it look great
+1. Make sure that tag field has this format: v<version number>, example `v1.0.4`
+1. Make sure that release title has this format: <version number>, example `1.0.4`
+1. Click `Publish Release` button
+1. Go to the `Actions` tab and check if release sucseeded
+1. **IMPORTANT** Turn on `master` branch protection again
 
 ***
 
