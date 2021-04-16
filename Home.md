@@ -59,7 +59,7 @@ git clone https://github.com/Cognifide/cogboard.git
 
 ### After successful installation CogBoard should be up and running on [localhost](http://localhost)
 
-#### For debugging see [Debugging](#Debugging) wiki section.
+#### For debugging see [Debugging](/wttech/cogboard/wiki/4.-Development#debugging#Debugging) wiki section.
 
 #### Running Cogboard on different port see [Changing default port](#Changing-Default-Port) wiki section.
 
