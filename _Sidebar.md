@@ -32,7 +32,7 @@
    * [Widget Frontend](/wttech/cogboard/wiki/4.-Development#frontend)
    * [Widget Backend](/wttech/cogboard/wiki/4.-Development#backend-optional)
    * [Debugging](/wttech/cogboard/wiki/4.-Development#debugging)
-   * [Functional Tests](/wttech/cogboard/wiki/4.-Development#automated-functional-tests)
+   * [Functional Tests](/wttech/cogboard/wiki/4.-Development#cypress-automated-functional-tests)
 5. [Release Process](#realese-process)
 6. [Known Issues](#known-issues)
    * [Concurrent Configuration](#concurrent-configuration-issue)
