@@ -115,10 +115,6 @@ Note: Repository admins only
 **Important:** There is no mechanism to merge configuration when two admins are making changes to boards and widgets.
 In order to prevent data lost only one admin should work at one time. When the second admin wants to make changes he needs to make sure that the previous one saved his changes. He should then refresh Cogboard before making his changes.
 
-## Unable to open cypress test
-**Error:** `Failed to deserialize the V8 snapshot blob. This can mean that the snapshot blob file is corrupted or missing.`  
-**Solution:** Use `npx cypress install --force` command from `cogboard\functional\cypress-tests\cypress` folder
-
 ***
  
 # Tips & Tricks
@@ -137,12 +133,16 @@ Admin can exclude widgets by adding widget names into `/mnt/app-config.json` fil
 
 ### Error while deploying Cogboard container
 
-If You see similar error while deploying Cogboard:
+If You see a similar error while deploying Cogboard:
 
 ```bash
 Failed to deploy 'cogboard Image id: cogboard/cogboard-app': com.github.dockerjava.api.exception.InternalServerErrorException: {"message":"error while creating mount source path '/host_mnt/c/Users/user.name/.workspace/cogboard/mnt': mkdir /host_mnt/c: file exists"
 ```
 If you recently changed your system password.
+
+### Unable to open cypress test
+**Error:** `Failed to deserialize the V8 snapshot blob. This can mean that the snapshot blob file is corrupted or missing.`  
+**Solution:** Use `npx cypress install --force` command from `cogboard\functional\cypress-tests\cypress` folder
 
 ###### Try to restart Docker Desktop so it will ask You for system credentials to access local filesystem.
 
