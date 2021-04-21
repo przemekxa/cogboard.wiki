@@ -115,6 +115,10 @@ Note: Repository admins only
 **Important:** There is no mechanism to merge configuration when two admins are making changes to boards and widgets.
 In order to prevent data lost only one admin should work at one time. When the second admin wants to make changes he needs to make sure that the previous one saved his changes. He should then refresh Cogboard before making his changes.
 
+## Unable to open cypress test
+**Error:** `Failed to deserialize the V8 snapshot blob. This can mean that the snapshot blob file is corrupted or missing.`  
+**Solution:** Use `npx cypress install --force` command from `cogboard\functional\cypress-tests\cypress` folder
+
 ***
  
 # Tips & Tricks
