@@ -10,7 +10,7 @@
    * [Boards](/wttech/cogboard/wiki/2.-Configuration#boards)
    * [Endpoints](/wttech/cogboard/wiki/2.-Configuration#endpoints)
    * [Credentials](/wttech/cogboard/wiki/2.-Configuration#credentials)
-3. [Cogboard Mobile]/wttech/cogboard/wiki/3.-Mobile
+3. [Cogboard Mobile](/wttech/cogboard/wiki/3.-Mobile)
 4. [Widgets](/wttech/cogboard/wiki/4.-Widgets#widgets)
    * [AEM Bundle Info](/wttech/cogboard/wiki/4.-Widgets#AEM-Bundle-Info)
    * [AEM Healthcheck](/wttech/cogboard/wiki/4.-Widgets#AEM-Healthcheck)
