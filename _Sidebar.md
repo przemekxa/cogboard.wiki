@@ -29,6 +29,7 @@
    * [White space](/wttech/cogboard/wiki/4.-Widgets#White-space)
    * [World Clock](/wttech/cogboard/wiki/4.-Widgets#World-Clock)
    * [Zabbix](/wttech/cogboard/wiki/4.-Widgets#Zabbix)
+   * [LogViewer](/wttech/cogboard/wiki/4.-Widgets#LogViewer)
 5. [Development](/wttech/cogboard/wiki/5.-Development#development)
    * [Widget Frontend](/wttech/cogboard/wiki/5.-Development#frontend)
    * [Widget Backend](/wttech/cogboard/wiki/5.-Development#backend-optional)
